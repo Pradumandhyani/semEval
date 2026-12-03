@@ -8,7 +8,7 @@ Task: <https://propaganda.math.unipd.it/semeval2027task9/>. Model source: <https
 
 - `outputs/submission_baseline_en_dev.zip`: actually trained CPU baseline predictions for the **English development phase**, 558 rows. Contains exactly `subtask_1_best_prediction.txt` at the ZIP root. This is a benchmark, not the final transformer model.
 - `reports/baseline_results.json`: validation selection and untouched article-disjoint local test results. Baseline local test Micro F1 **0.302419**, Macro F1 **0.209031**.
-- `colab/SemEval2027_English.ipynb`: self-contained GPU training notebook, embedding only English text data, code and the official development target. Its final cells download the transformer submission and training reports after training completes.
+- `colab/SemEval2027_Run_Once.ipynb`: self-contained notebook with **one runnable code cell**, embedding English text data, code and the official development target. `SemEval2027_English.ipynb` is the same updated notebook. `SemEval2027_Run_Once.py` is an equivalent standalone runner for an existing Colab session.
 - `reports/data_audit.json`: exact data provenance, counts, offset mismatches, duplicate and annotation-conflict resolution.
 - `models/baseline/model.joblib`: fitted CPU model. Only load model files you trust.
 
@@ -28,16 +28,20 @@ The initial release lacks no-frame examples and is less representative than late
 
 ## GPU training in Colab
 
-1. In Colab choose **File → Upload notebook** and select `colab/SemEval2027_English.ipynb`.
+1. In Colab choose **File → Open notebook → Upload** and select `colab/SemEval2027_Run_Once.ipynb`. Use the notebook-opening menu, not the left Files panel preview.
 2. Choose **Runtime → Change runtime type → T4 GPU**. An available CUDA GPU and Internet access to PyPI/Hugging Face are required.
-3. Choose **Runtime → Run all**. No separate corpus upload is needed: the English-only data is embedded in the notebook. Keep it private under the corpus terms.
-4. The competition profile independently fine-tunes `microsoft/deberta-v3-base` with two seeds/learning rates and `microsoft/deberta-v3-large` once. Each starts from the original pretrained model, uses supervised multi-label BCE, mixed precision, gradient accumulation, clipping, warmup, cosine learning-rate decay, and early stopping. Runs use up to six epochs. Paragraph text gets priority over a short title; long paragraphs retain both their beginning and end.
+3. Run its **single code cell**. Configuration and every required step are in that one cell, so `PROFILE` does not depend on another cell. Failed training stops before scoring and downloads. No separate corpus upload is needed. Keep the notebook private under the corpus terms.
+
+The setup checks now include a small randomly initialized DeBERTa backward-pass regression test on the available GPU (or CPU locally). It uses relative attention, frozen vocabulary embeddings, weighted BCE and two accumulated micro-batches, and compares gradients with checkpointing disabled. Training uses explicit non-reentrant activation checkpointing (`use_reentrant=False`) to avoid the reported shared-graph second-backward failure. No `retain_graph=True` workaround is used. TensorFlow/Flax imports are disabled in this PyTorch-only training process.
+4. The competition profile fine-tunes `microsoft/deberta-v3-base` twice (unweighted and weighted BCE, different seeds) and `microsoft/deberta-v3-large` once (weighted BCE). Each starts from the original pretrained model. It uses mixed precision, gradient accumulation to effective batch 16, clipping, warmup, cosine learning-rate decay, and early stopping. Base runs use up to seven epochs and large up to six. Micro-batches are 2/2/1 and input length defaults to 256. The vocabulary embeddings stay frozen to save optimizer memory, while encoder, pooler and classifier are fine-tuned. The new classification head has a higher learning rate. Weighted BCE uses square-root inverse label frequency capped at 3, calculated from training rows only. Paragraph text gets priority over a short title; long paragraphs retain their beginning and end.
 5. Each epoch is scored using the official Micro F1 definition. A single global sigmoid threshold is calibrated on validation data. This is less prone to overfitting than 14 thresholds on only 221 validation examples. The best individual model, the top-two average and the full average compete on validation Micro F1. Ensembling is selected only if it helps validation.
-6. The chosen recipe is refitted on all allowed training paragraphs for its validation-selected epoch count. Predictions are then generated for the official development keys. The final cells check the supplied scorer and download `submission_en_dev.zip` and `training_reports.zip`.
+6. The chosen recipe is refitted on all allowed training paragraphs for its validation-selected epoch count. Predictions are generated for the official development keys. The same code cell then runs the supplied scorer and downloads `submission_en_dev.zip` and `training_reports.zip`.
 
-Several full fine-tuning runs and refits can take hours on a free T4. Actual time depends on allocation, model downloads and selected epochs. A GPU quota interruption may require another session. Completed runs in the same session are reused; an interrupted individual run restarts. Use `--profile quick` for two DeBERTa-v3-small experiments when compute is limited; this changes the candidate set and offers no accuracy guarantee. Do not repeatedly train the same model on development predictions or tune on hidden evaluation scores.
+The cell prints Micro F1, Macro F1, and **exact-match accuracy** on held-out local test articles. Exact-match accuracy counts a paragraph as correct only if its entire predicted label set matches the gold labels. Micro F1 is the competition ranking metric. The report ZIP includes `reports/metrics_summary.csv`, `reports/transformer_results.json`, and setup/training logs. If downloads are blocked, retrieve the files from Colab's Files panel under `/content/semeval_english_v2/`. A 0.50+ score is a target, not a guaranteed outcome. The runner explicitly reports when its local Micro F1 is below that target.
 
-Save `models/deberta/final/` **and** `models/deberta/inference.json` before Colab expires if you want to reuse the models. Weights are not stored inside the submission ZIP. Preserve this folder structure for inference.
+Several fine-tuning runs and refits can take hours on a free T4. Actual time depends on allocation, model downloads and selected epochs. Completed runs are reused. Interrupted runs resume from the last completed epoch, including optimizer, scheduler and scaler state. Checkpoints must remain in the same session or be preserved in user-owned persistent storage. Recipe/data fingerprints prevent accidental reuse of incompatible checkpoints. Each finished candidate also produces a provisional ZIP under `outputs/candidates/`; these use only the training partition before full-data refit. Choose `PROFILE = 'balanced'` for the two base runs, or `'quick'` for two smaller models. Do not tune on hidden evaluation labels.
+
+Save `models/deberta_v2_256/final/` **and** `models/deberta_v2_256/inference.json` before Colab expires to reuse the models. Set `DOWNLOAD_WEIGHTS = True` in the notebook for an optional several-GB model download. Weights are not inside the submission ZIP. The command-line default output directory is `models/deberta_v2`; the generated notebook uses a length-specific directory.
 
 ## Run locally in VS Code / PowerShell
 
@@ -71,7 +75,7 @@ The curated data and split are already prepared. To restore the original package
 Use the participant file and raw English articles from the phase you intend to enter. A development ZIP will not match a future evaluation target. With saved transformer weights and a GPU:
 
 ```powershell
-& .\.venv\Scripts\python.exe -m framing.predict --articles path/to/EN/raw-documents --target path/to/subtask-1-participant.txt --zip outputs/submission_en.zip
+& .\.venv\Scripts\python.exe -m framing.predict --model models/deberta_v2_256/inference.json --articles path/to/EN/raw-documents --target path/to/subtask-1-participant.txt --zip outputs/submission_en.zip
 ```
 
 To validate and package an existing prediction file:

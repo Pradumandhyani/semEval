@@ -1,4 +1,5 @@
 .venv/
+.test-wheels/
 __pycache__/
 *.pyc
 models/
