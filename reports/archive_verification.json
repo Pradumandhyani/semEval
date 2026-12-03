@@ -1,0 +1,23 @@
+[
+  {
+    "directory": "D:\\PHD\\RM\\semEval\\data-fourth-batch-russian-2026_11_1",
+    "archive": "D:\\PHD\\RM\\semEval\\data-fourth-batch-russian-2026_11_1.zip",
+    "files": 5866,
+    "mismatch_count": 0,
+    "mismatches": []
+  },
+  {
+    "directory": "D:\\PHD\\RM\\semEval\\starter-kit-v2",
+    "archive": "D:\\PHD\\RM\\semEval\\starter-kit-v2.zip",
+    "files": 11,
+    "mismatch_count": 0,
+    "mismatches": []
+  },
+  {
+    "directory": "D:\\PHD\\RM\\semEval\\trialdataSemEval2027Task9 (1)",
+    "archive": "D:\\PHD\\RM\\semEval\\trialdataSemEval2027Task9 (1).zip",
+    "files": 75,
+    "mismatch_count": 0,
+    "mismatches": []
+  }
+]

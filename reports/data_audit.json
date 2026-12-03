@@ -1,0 +1,457 @@
+{
+  "sources": [
+    {
+      "source": "initial",
+      "paragraphs": 252,
+      "articles": 54,
+      "offset_policies": {
+        "preserve_newlines": 54
+      },
+      "companion_text_used_for_offset_mismatches": [
+        [
+          "EN_TEST_doc_4.txt",
+          3590,
+          3746
+        ],
+        [
+          "EN_TEST_doc_4.txt",
+          4591,
+          4729
+        ],
+        [
+          "EN_TEST_doc_4.txt",
+          5140,
+          5360
+        ],
+        [
+          "EN_TEST_doc_4.txt",
+          5728,
+          5996
+        ],
+        [
+          "EN_TEST_doc_4.txt",
+          5998,
+          6230
+        ],
+        [
+          "EN_TEST_doc_4.txt",
+          7047,
+          7256
+        ],
+        [
+          "EN_TEST_doc_5.txt",
+          0,
+          176
+        ],
+        [
+          "EN_TEST_doc_33.txt",
+          2526,
+          2778
+        ],
+        [
+          "EN_TEST_doc_43.txt",
+          2187,
+          2362
+        ]
+      ]
+    },
+    {
+      "source": "second",
+      "paragraphs": 1036,
+      "articles": 96,
+      "offset_policies": {
+        "preserve_newlines": 96
+      },
+      "companion_text_used_for_offset_mismatches": [
+        [
+          "EN_TRAIL_1.txt",
+          70,
+          568
+        ],
+        [
+          "EN_TRAIL_1.txt",
+          574,
+          1303
+        ],
+        [
+          "EN_TRAIL_1.txt",
+          1307,
+          2042
+        ],
+        [
+          "EN_TRAIL_1.txt",
+          2046,
+          2761
+        ],
+        [
+          "EN_TRAIL_1.txt",
+          2765,
+          3089
+        ],
+        [
+          "EN_M_TRAIN_5.txt",
+          0,
+          81
+        ],
+        [
+          "EN_M_TRAIN_5.txt",
+          85,
+          250
+        ],
+        [
+          "EN_M_TRAIN_5.txt",
+          254,
+          555
+        ],
+        [
+          "EN_M_TRAIN_5.txt",
+          559,
+          878
+        ],
+        [
+          "EN_M_TRAIN_5.txt",
+          882,
+          1054
+        ],
+        [
+          "EN_M_TRAIN_5.txt",
+          1058,
+          1217
+        ],
+        [
+          "EN_M_TRAIN_5.txt",
+          1221,
+          1529
+        ],
+        [
+          "EN_M_TRAIN_5.txt",
+          1533,
+          1858
+        ],
+        [
+          "EN_M_TRAIN_5.txt",
+          1862,
+          2023
+        ],
+        [
+          "EN_M_TRAIN_5.txt",
+          2027,
+          2361
+        ],
+        [
+          "EN_M_TRAIN_5.txt",
+          2365,
+          2583
+        ],
+        [
+          "EN_M_TRAIN_5.txt",
+          2587,
+          2777
+        ],
+        [
+          "EN_M_TRAIN_5.txt",
+          2781,
+          3229
+        ],
+        [
+          "EN_M_TRAIN_5.txt",
+          3233,
+          3538
+        ],
+        [
+          "EN_M_TRAIN_5.txt",
+          3542,
+          3936
+        ],
+        [
+          "EN_M_TRAIN_5.txt",
+          3940,
+          4157
+        ],
+        [
+          "EN_M_TRAIN_5.txt",
+          4161,
+          4502
+        ],
+        [
+          "EN_M_TRAIN_5.txt",
+          4506,
+          4877
+        ],
+        [
+          "EN_M_TRAIN_5.txt",
+          4881,
+          5087
+        ],
+        [
+          "EN_M_TRAIN_5.txt",
+          5091,
+          5311
+        ],
+        [
+          "EN_M_TRAIN_5.txt",
+          5315,
+          5663
+        ],
+        [
+          "EN_M_TRAIN_5.txt",
+          5667,
+          5856
+        ],
+        [
+          "EN_M_TRAIN_5.txt",
+          5860,
+          6161
+        ],
+        [
+          "EN_M_TRAIN_5.txt",
+          6165,
+          6352
+        ],
+        [
+          "EN_M_TRAIN_5.txt",
+          6356,
+          6551
+        ],
+        [
+          "EN_M_TRAIN_5.txt",
+          6555,
+          6689
+        ],
+        [
+          "EN_M_TRAIN_5.txt",
+          6693,
+          6807
+        ],
+        [
+          "EN_M_TRAIN_5.txt",
+          6811,
+          7244
+        ],
+        [
+          "EN_M_TRAIN_5.txt",
+          7248,
+          7329
+        ],
+        [
+          "EN_M_TRAIN_19.txt",
+          2135,
+          2643
+        ],
+        [
+          "EN_M_TRAIN_19.txt",
+          2647,
+          3021
+        ],
+        [
+          "EN_M_TRAIN_19.txt",
+          3025,
+          3477
+        ],
+        [
+          "EN_M_TRAIN_2.txt",
+          0,
+          63
+        ],
+        [
+          "EN_M_TRAIN_2.txt",
+          67,
+          196
+        ],
+        [
+          "EN_M_TRAIN_2.txt",
+          200,
+          413
+        ],
+        [
+          "EN_M_TRAIN_2.txt",
+          417,
+          542
+        ],
+        [
+          "EN_M_TRAIN_2.txt",
+          546,
+          877
+        ],
+        [
+          "EN_M_TRAIN_2.txt",
+          881,
+          1244
+        ],
+        [
+          "EN_M_TRAIN_2.txt",
+          1248,
+          1287
+        ],
+        [
+          "EN_M_TRAIN_2.txt",
+          1291,
+          1662
+        ],
+        [
+          "EN_M_TRAIN_2.txt",
+          1666,
+          2019
+        ],
+        [
+          "EN_M_TRAIN_2.txt",
+          2023,
+          2300
+        ],
+        [
+          "EN_M_TRAIN_2.txt",
+          2304,
+          2657
+        ],
+        [
+          "EN_M_TRAIN_6.txt",
+          0,
+          71
+        ],
+        [
+          "EN_M_TRAIN_6.txt",
+          75,
+          241
+        ],
+        [
+          "EN_M_TRAIN_6.txt",
+          245,
+          522
+        ],
+        [
+          "EN_M_TRAIN_6.txt",
+          526,
+          684
+        ],
+        [
+          "EN_M_TRAIN_6.txt",
+          688,
+          952
+        ],
+        [
+          "EN_M_TRAIN_6.txt",
+          956,
+          989
+        ],
+        [
+          "EN_M_TRAIN_6.txt",
+          993,
+          1125
+        ],
+        [
+          "EN_M_TRAIN_6.txt",
+          1129,
+          1464
+        ],
+        [
+          "EN_M_TRAIN_6.txt",
+          1468,
+          1541
+        ],
+        [
+          "EN_M_TRAIN_6.txt",
+          1545,
+          1746
+        ],
+        [
+          "EN_M_TRAIN_6.txt",
+          1750,
+          1790
+        ],
+        [
+          "EN_M_TRAIN_6.txt",
+          1794,
+          2265
+        ],
+        [
+          "EN_M_TRAIN_6.txt",
+          2269,
+          2484
+        ],
+        [
+          "EN_M_TRAIN_6.txt",
+          2488,
+          2713
+        ],
+        [
+          "EN_M_TRAIN_6.txt",
+          2717,
+          3220
+        ]
+      ]
+    },
+    {
+      "source": "trial",
+      "paragraphs": 113,
+      "articles": 5,
+      "offset_policies": {
+        "preserve_newlines": 5
+      },
+      "companion_text_used_for_offset_mismatches": [
+        [
+          "EN_TRAIL_1.txt",
+          70,
+          568
+        ],
+        [
+          "EN_TRAIL_1.txt",
+          574,
+          1303
+        ],
+        [
+          "EN_TRAIL_1.txt",
+          1307,
+          2042
+        ],
+        [
+          "EN_TRAIL_1.txt",
+          2046,
+          2761
+        ],
+        [
+          "EN_TRAIL_1.txt",
+          2765,
+          3089
+        ]
+      ]
+    }
+  ],
+  "training_paragraphs": 1288,
+  "training_articles": 150,
+  "empty_label_paragraphs": 258,
+  "label_counts": {
+    "Political": 214,
+    "Public_opinion": 65,
+    "External_regulation_and_reputation": 96,
+    "Security_and_defense": 219,
+    "Economic": 118,
+    "Quality_of_life": 121,
+    "Legality_Constitutionality_and_jurisprudence": 94,
+    "Fairness_and_equality": 72,
+    "Health_and_safety": 133,
+    "Policy_prescription_and_evaluation": 115,
+    "Capacity_and_resources": 100,
+    "Morality": 76,
+    "Crime_and_punishment": 90,
+    "Cultural_identity": 48
+  },
+  "dev_paragraphs": 558,
+  "dev_articles": 55,
+  "excluded": "All non-English data, images, ST2 annotations, development ST2b gold labels",
+  "deduplicated_paragraphs": 113,
+  "annotation_conflicts": [
+    {
+      "key": [
+        "EN_TRAIL_1.txt",
+        2046,
+        2761
+      ],
+      "sources": [
+        "second",
+        "trial"
+      ],
+      "selected": "second",
+      "labels": []
+    }
+  ]
+}
