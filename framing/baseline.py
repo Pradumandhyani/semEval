@@ -1,5 +1,6 @@
 """CPU benchmark: tune TF-IDF logistic models, then refit the selected model."""
 import argparse
+import hashlib
 import json
 from pathlib import Path
 import time
@@ -43,8 +44,22 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--data', default='data/english')
     parser.add_argument('--out', default='models/baseline')
+    parser.add_argument('--report-dir', default='reports')
+    parser.add_argument('--reuse', action='store_true')
     args = parser.parse_args()
     data, out = Path(args.data), Path(args.out)
+    reports = Path(args.report_dir)
+    fingerprint = hashlib.sha256((data/'train.jsonl').read_bytes() + (data/'split.json').read_bytes()).hexdigest()
+    complete = out/'complete.json'
+    if args.reuse and complete.exists():
+        saved = json.loads(complete.read_text())
+        if saved['data_fingerprint'] != fingerprint:
+            raise ValueError('Baseline data changed; choose a new --out directory')
+        if all(p.exists() for p in [out/'selection_probabilities.npz', out/'model.joblib', reports/'baseline_results.json']):
+            print('Reusing completed CPU baseline', flush=True)
+            return
+    if args.reuse and (out/'model.joblib').exists():
+        raise ValueError('Existing baseline has no compatible completion record; choose a new --out')
     out.mkdir(parents=True, exist_ok=True)
     rows = load_rows(data/'train.jsonl')
     dev = load_rows(data/'dev.jsonl')
@@ -78,10 +93,10 @@ def main():
                   split_counts={k:len(split[k]) for k in ['train','validation','test']},
                   seconds=time.monotonic()-start,
                   note='Test labels used once after validation selection. Final model refitted on all training rows.')
-    dump_json('reports/baseline_results.json', report)
-    write_predictions('reports/baseline_test_predictions.tsv', [rows[i] for i in test],
+    dump_json(reports/'baseline_results.json', report)
+    write_predictions(reports/'baseline_test_predictions.tsv', [rows[i] for i in test],
                       [[LABELS[j] for j in np.flatnonzero(p)] for p in predicted])
-    write_predictions('reports/baseline_test_gold.tsv', [rows[i] for i in test], [rows[i]['labels'] for i in test])
+    write_predictions(reports/'baseline_test_gold.tsv', [rows[i] for i in test], [rows[i]['labels'] for i in test])
     np.savez_compressed(out/'selection_probabilities.npz', validation=val_probabilities, test=test_probabilities)
     features = vectorizer()
     x = features.fit_transform(texts(rows,best['title']))
@@ -93,7 +108,8 @@ def main():
     prediction = Path('outputs/baseline/subtask_1_best_prediction.txt')
     write_predictions(prediction,dev,labels)
     package=validate_and_zip(prediction,data/'dev-target.tsv','outputs/submission_baseline_en_dev.zip')
-    dump_json('reports/baseline_submission.json',package)
+    dump_json(reports/'baseline_submission.json',package)
+    dump_json(complete, dict(data_fingerprint=fingerprint))
     print(json.dumps(report,indent=2),flush=True)
 
 

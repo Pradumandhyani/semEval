@@ -10,15 +10,17 @@ import transformers
 from transformers import DebertaV2Config, DebertaV2ForSequenceClassification
 
 
-def configure_memory_saving_training(model):
-    for parameter in model.base_model.embeddings.parameters():
-        parameter.requires_grad = False
+def configure_memory_saving_training(model, freeze_embeddings=True,gradient_checkpointing=True):
+    if freeze_embeddings:
+        for parameter in model.base_model.embeddings.parameters():
+            parameter.requires_grad = False
     # DeBERTa shares relative-position tensors across encoder layers. Reentrant
     # checkpoint backward can traverse the same shared graph more than once.
     # The non-reentrant implementation records the graph and handles this case.
-    model.gradient_checkpointing_enable(
-        gradient_checkpointing_kwargs={'use_reentrant': False}
-    )
+    if gradient_checkpointing:
+        model.gradient_checkpointing_enable(
+            gradient_checkpointing_kwargs={'use_reentrant': False}
+        )
     # Non-reentrant checkpointing works with frozen inputs. No artificial
     # requires_grad hook on vocabulary embeddings is needed.
     return model

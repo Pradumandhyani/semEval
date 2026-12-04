@@ -1,0 +1,246 @@
+{
+  "model": "TF-IDF word/character logistic regression",
+  "selected": {
+    "C": 8.0,
+    "title": false,
+    "threshold": 0.12,
+    "micro_f1": 0.3295638126009693,
+    "micro_precision": 0.3090909090909091,
+    "micro_recall": 0.35294117647058826,
+    "macro_precision": 0.4535971757710888,
+    "macro_recall": 0.2567528821940586,
+    "macro_f1": 0.2321077350819118,
+    "hamming_loss": 0.11473820297349709,
+    "exact_match_accuracy": 0.167420814479638
+  },
+  "validation_selection": [
+    {
+      "C": 0.5,
+      "title": false,
+      "threshold": 0.10999999999999999,
+      "micro_f1": 0.2653927813163482,
+      "micro_precision": 0.19142419601837674,
+      "micro_recall": 0.43252595155709345,
+      "macro_precision": 0.5104655968429908,
+      "macro_recall": 0.29679018149606384,
+      "macro_f1": 0.15223244564480037,
+      "hamming_loss": 0.21266968325791855,
+      "exact_match_accuracy": 0.004524886877828055
+    },
+    {
+      "C": 2.0,
+      "title": false,
+      "threshold": 0.13,
+      "micro_f1": 0.32941176470588235,
+      "micro_precision": 0.2864450127877238,
+      "micro_recall": 0.3875432525951557,
+      "macro_precision": 0.4613537597408565,
+      "macro_recall": 0.27291601644542823,
+      "macro_f1": 0.21926277394391402,
+      "hamming_loss": 0.13251454427925016,
+      "exact_match_accuracy": 0.10407239819004525
+    },
+    {
+      "C": 8.0,
+      "title": false,
+      "threshold": 0.12,
+      "micro_f1": 0.3295638126009693,
+      "micro_precision": 0.3090909090909091,
+      "micro_recall": 0.35294117647058826,
+      "macro_precision": 0.4535971757710888,
+      "macro_recall": 0.2567528821940586,
+      "macro_f1": 0.2321077350819118,
+      "hamming_loss": 0.11473820297349709,
+      "exact_match_accuracy": 0.167420814479638
+    },
+    {
+      "C": 32.0,
+      "title": false,
+      "threshold": 0.07,
+      "micro_f1": 0.3255131964809384,
+      "micro_precision": 0.2824427480916031,
+      "micro_recall": 0.38408304498269896,
+      "macro_precision": 0.28267182332718277,
+      "macro_recall": 0.28386132386132384,
+      "macro_f1": 0.23074256188955708,
+      "hamming_loss": 0.13219133807369102,
+      "exact_match_accuracy": 0.12669683257918551
+    },
+    {
+      "C": 0.5,
+      "title": true,
+      "threshold": 0.16999999999999998,
+      "micro_f1": 0.2594594594594595,
+      "micro_precision": 0.2706766917293233,
+      "micro_recall": 0.2491349480968858,
+      "macro_precision": 0.6716613756613757,
+      "macro_recall": 0.13314510652745948,
+      "macro_f1": 0.08661457384349731,
+      "hamming_loss": 0.10568842921784098,
+      "exact_match_accuracy": 0.14027149321266968
+    },
+    {
+      "C": 2.0,
+      "title": true,
+      "threshold": 0.14999999999999997,
+      "micro_f1": 0.29541595925297115,
+      "micro_precision": 0.29,
+      "micro_recall": 0.30103806228373703,
+      "macro_precision": 0.5142752274534772,
+      "macro_recall": 0.1971754226165991,
+      "macro_f1": 0.15438126860707246,
+      "hamming_loss": 0.1134453781512605,
+      "exact_match_accuracy": 0.15384615384615385
+    },
+    {
+      "C": 8.0,
+      "title": true,
+      "threshold": 0.09,
+      "micro_f1": 0.31295843520782396,
+      "micro_precision": 0.24196597353497165,
+      "micro_recall": 0.4429065743944637,
+      "macro_precision": 0.2895971055666893,
+      "macro_recall": 0.3453714477243889,
+      "macro_f1": 0.2388127118121642,
+      "hamming_loss": 0.16968325791855204,
+      "exact_match_accuracy": 0.07692307692307693
+    },
+    {
+      "C": 32.0,
+      "title": true,
+      "threshold": 0.07,
+      "micro_f1": 0.29195088676671216,
+      "micro_precision": 0.240990990990991,
+      "micro_recall": 0.370242214532872,
+      "macro_precision": 0.2840950058336656,
+      "macro_recall": 0.30021774521774525,
+      "macro_f1": 0.22937336543997947,
+      "hamming_loss": 0.15287653522947642,
+      "exact_match_accuracy": 0.08597285067873303
+    }
+  ],
+  "heldout_test": {
+    "micro_precision": 0.29069767441860467,
+    "micro_recall": 0.31512605042016806,
+    "micro_f1": 0.3024193548387097,
+    "macro_precision": 0.32684642066995007,
+    "macro_recall": 0.22183521183521185,
+    "macro_f1": 0.20903062715052584,
+    "hamming_loss": 0.12280701754385964,
+    "exact_match_accuracy": 0.15204678362573099
+  },
+  "heldout_test_per_label": [
+    {
+      "label": "Economic",
+      "precision": 0.42857142857142855,
+      "recall": 0.25,
+      "f1": 0.3157894736842105,
+      "support": 12
+    },
+    {
+      "label": "Capacity_and_resources",
+      "precision": 0.375,
+      "recall": 0.16666666666666666,
+      "f1": 0.23076923076923078,
+      "support": 18
+    },
+    {
+      "label": "Morality",
+      "precision": 0.3333333333333333,
+      "recall": 0.1,
+      "f1": 0.15384615384615385,
+      "support": 10
+    },
+    {
+      "label": "Fairness_and_equality",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 10
+    },
+    {
+      "label": "Legality_Constitutionality_and_jurisprudence",
+      "precision": 0.5,
+      "recall": 0.1111111111111111,
+      "f1": 0.18181818181818182,
+      "support": 9
+    },
+    {
+      "label": "Policy_prescription_and_evaluation",
+      "precision": 0.35,
+      "recall": 0.4666666666666667,
+      "f1": 0.4,
+      "support": 15
+    },
+    {
+      "label": "Crime_and_punishment",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 8
+    },
+    {
+      "label": "Security_and_defense",
+      "precision": 0.38961038961038963,
+      "recall": 0.6818181818181818,
+      "f1": 0.49586776859504134,
+      "support": 44
+    },
+    {
+      "label": "Health_and_safety",
+      "precision": 0.23529411764705882,
+      "recall": 0.25,
+      "f1": 0.24242424242424243,
+      "support": 16
+    },
+    {
+      "label": "Quality_of_life",
+      "precision": 0.25,
+      "recall": 0.5,
+      "f1": 0.3333333333333333,
+      "support": 18
+    },
+    {
+      "label": "Cultural_identity",
+      "precision": 1.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 4
+    },
+    {
+      "label": "Public_opinion",
+      "precision": 0.3333333333333333,
+      "recall": 0.14285714285714285,
+      "f1": 0.2,
+      "support": 7
+    },
+    {
+      "label": "Political",
+      "precision": 0.07692307692307693,
+      "recall": 0.25,
+      "f1": 0.11764705882352941,
+      "support": 12
+    },
+    {
+      "label": "External_regulation_and_reputation",
+      "precision": 0.3333333333333333,
+      "recall": 0.1111111111111111,
+      "f1": 0.16666666666666666,
+      "support": 18
+    },
+    {
+      "label": "None",
+      "precision": 0.2972972972972973,
+      "recall": 0.2972972972972973,
+      "f1": 0.2972972972972973,
+      "support": 37
+    }
+  ],
+  "split_counts": {
+    "train": 896,
+    "validation": 221,
+    "test": 171
+  },
+  "seconds": 15.656000000075437,
+  "note": "Test labels used once after validation selection. Final model refitted on all training rows."
+}

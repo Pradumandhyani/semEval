@@ -1,0 +1,214 @@
+{
+  "target": {
+    "metric": "Micro F1",
+    "value": 0.7,
+    "status": "Unverified target; no new GPU experiment has run locally"
+  },
+  "audited_data": {
+    "rows": 1288,
+    "valid_no_frame_rows": 258,
+    "blank_or_invalid_rows_removed": 0,
+    "split_counts": {
+      "train": 896,
+      "validation": 221,
+      "test": 171
+    }
+  },
+  "measured_base_tokenization": {
+    "train": {
+      "token_percentiles": [
+        2.0,
+        60.0,
+        116.0,
+        135.0,
+        194.29999999999882,
+        313.0
+      ],
+      "truncated_at_128": 141,
+      "truncated_at_256": 4,
+      "truncated_at_512": 0
+    },
+    "dev": {
+      "token_percentiles": [
+        7.0,
+        62.5,
+        104.60000000000002,
+        120.0,
+        168.28999999999985,
+        203.0
+      ],
+      "truncated_at_128": 45,
+      "truncated_at_256": 0,
+      "truncated_at_512": 0
+    }
+  },
+  "confirmed_corrections": [
+    "Include optimized CPU baseline in model selection",
+    "Compare ensembles with the same calibration procedure as individual models",
+    "Evaluate calibration on separate validation article groups",
+    "Use larger hardware-aware micro-batches for final refits while preserving old batch-1 resume states"
+  ],
+  "new_controlled_changes": [
+    "Fine-tune all layers including embeddings",
+    "Use plain BCE without focal/ASL/class-weight parameters in the new profile",
+    "Use one learning rate for head and encoder",
+    "Compare paragraph-only input with one title-input ablation",
+    "Search exact global threshold breakpoints; retain per-label thresholds only after grouped validation comparison"
+  ],
+  "baseline_threshold_evidence": {
+    "exact_global_threshold": 0.11450124833143728,
+    "exact_global_fitted_validation_micro_f1": 0.334913112164297,
+    "chosen_calibration": "per_label_temperature",
+    "article_grouped_calibration_cv_micro_f1": 0.344311377245509,
+    "inference_threshold": [
+      0.11620297531714446,
+      0.11986814231628838,
+      0.1629483827318397,
+      0.1629483827318397,
+      0.168823321272696,
+      0.18761620025163456,
+      0.18483933524002538,
+      0.2879483827318397,
+      0.11620297531714446,
+      0.23002155346354702,
+      0.1629483827318397,
+      0.1629483827318397,
+      0.1629483827318397,
+      0.14170013414391566
+    ],
+    "temperature": 1.25,
+    "full_validation_scores": {
+      "micro_precision": 0.38484848484848483,
+      "micro_recall": 0.43944636678200694,
+      "micro_f1": 0.41033925686591277,
+      "macro_precision": 0.42019917480602526,
+      "macro_recall": 0.3102705518881989,
+      "macro_f1": 0.289341023397071,
+      "hamming_loss": 0.10084033613445378,
+      "exact_match_accuracy": 0.22624434389140272
+    },
+    "interpretation": "Thresholds are model-dependent. Fitted validation scores are optimistic compared with article-held-out calibration. No test labels used."
+  },
+  "experiments": [
+    {
+      "model": "microsoft/deberta-v3-base",
+      "seed": 42,
+      "lr": 2e-05,
+      "epochs": 8,
+      "loss": "bce",
+      "max_length": 512,
+      "weight_decay": 0.01,
+      "warmup": 0.1,
+      "dropout": 0.1,
+      "name": "full_base_bce_lr2e5",
+      "freeze_embeddings": false,
+      "head_lr_multiplier": 1.0,
+      "input_style": "paragraph_v5",
+      "use_title": false,
+      "robust_validation": true,
+      "gradient_checkpointing": false,
+      "patience": 2
+    },
+    {
+      "model": "microsoft/deberta-v3-base",
+      "seed": 42,
+      "lr": 2e-05,
+      "epochs": 8,
+      "loss": "bce",
+      "max_length": 512,
+      "weight_decay": 0.01,
+      "warmup": 0.1,
+      "dropout": 0.1,
+      "name": "full_base_bce_title",
+      "freeze_embeddings": false,
+      "head_lr_multiplier": 1.0,
+      "input_style": "paragraph_v5",
+      "use_title": true,
+      "robust_validation": true,
+      "gradient_checkpointing": false,
+      "patience": 2
+    },
+    {
+      "model": "microsoft/deberta-v3-base",
+      "seed": 42,
+      "lr": 1e-05,
+      "epochs": 8,
+      "loss": "bce",
+      "max_length": 512,
+      "weight_decay": 0.01,
+      "warmup": 0.1,
+      "dropout": 0.1,
+      "name": "full_base_bce_lr1e5",
+      "freeze_embeddings": false,
+      "head_lr_multiplier": 1.0,
+      "input_style": "paragraph_v5",
+      "use_title": false,
+      "robust_validation": true,
+      "gradient_checkpointing": false,
+      "patience": 2
+    },
+    {
+      "model": "FacebookAI/roberta-base",
+      "seed": 42,
+      "lr": 2e-05,
+      "epochs": 8,
+      "loss": "bce",
+      "max_length": 512,
+      "weight_decay": 0.01,
+      "warmup": 0.1,
+      "dropout": 0.1,
+      "name": "full_roberta_base_bce",
+      "freeze_embeddings": false,
+      "head_lr_multiplier": 1.0,
+      "input_style": "paragraph_v5",
+      "use_title": false,
+      "robust_validation": true,
+      "gradient_checkpointing": false,
+      "patience": 2
+    },
+    {
+      "model": "microsoft/deberta-v3-large",
+      "seed": 42,
+      "lr": 6e-06,
+      "epochs": 6,
+      "loss": "bce",
+      "max_length": 512,
+      "weight_decay": 0.01,
+      "warmup": 0.1,
+      "dropout": 0.1,
+      "name": "full_deberta_large_bce",
+      "freeze_embeddings": false,
+      "head_lr_multiplier": 1.0,
+      "input_style": "paragraph_v5",
+      "use_title": false,
+      "robust_validation": true,
+      "gradient_checkpointing": true,
+      "patience": 2,
+      "large": true
+    },
+    {
+      "model": "FacebookAI/roberta-large",
+      "seed": 42,
+      "lr": 1e-05,
+      "epochs": 6,
+      "loss": "bce",
+      "max_length": 512,
+      "weight_decay": 0.01,
+      "warmup": 0.1,
+      "dropout": 0.1,
+      "name": "full_roberta_large_bce",
+      "freeze_embeddings": false,
+      "head_lr_multiplier": 1.0,
+      "input_style": "paragraph_v5",
+      "use_title": false,
+      "robust_validation": true,
+      "gradient_checkpointing": true,
+      "patience": 2,
+      "large": true
+    }
+  ],
+  "sources": [
+    "https://huggingface.co/microsoft/deberta-v3-large",
+    "https://huggingface.co/FacebookAI/roberta-large"
+  ]
+}

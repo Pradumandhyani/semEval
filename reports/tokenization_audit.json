@@ -1,0 +1,28 @@
+{
+  "train": {
+    "token_percentiles": [
+      2.0,
+      60.0,
+      116.0,
+      135.0,
+      194.29999999999882,
+      313.0
+    ],
+    "truncated_at_128": 141,
+    "truncated_at_256": 4,
+    "truncated_at_512": 0
+  },
+  "dev": {
+    "token_percentiles": [
+      7.0,
+      62.5,
+      104.60000000000002,
+      120.0,
+      168.28999999999985,
+      203.0
+    ],
+    "truncated_at_128": 45,
+    "truncated_at_256": 0,
+    "truncated_at_512": 0
+  }
+}

@@ -1,0 +1,1315 @@
+{
+  "data_fingerprint": "592532852e4bf8352bde62070a1a4dc7ab55e4ab8bf9fba79fbc560349661814",
+  "split_counts": {
+    "train": 896,
+    "validation": 221,
+    "test": 171
+  },
+  "labels": [
+    "Economic",
+    "Capacity_and_resources",
+    "Morality",
+    "Fairness_and_equality",
+    "Legality_Constitutionality_and_jurisprudence",
+    "Policy_prescription_and_evaluation",
+    "Crime_and_punishment",
+    "Security_and_defense",
+    "Health_and_safety",
+    "Quality_of_life",
+    "Cultural_identity",
+    "Public_opinion",
+    "Political",
+    "External_regulation_and_reputation"
+  ],
+  "training_label_counts": {
+    "Economic": 71,
+    "Capacity_and_resources": 64,
+    "Morality": 58,
+    "Fairness_and_equality": 55,
+    "Legality_Constitutionality_and_jurisprudence": 76,
+    "Policy_prescription_and_evaluation": 87,
+    "Crime_and_punishment": 71,
+    "Security_and_defense": 145,
+    "Health_and_safety": 82,
+    "Quality_of_life": 92,
+    "Cultural_identity": 37,
+    "Public_opinion": 52,
+    "Political": 154,
+    "External_regulation_and_reputation": 61
+  },
+  "training_label_cooccurrence": [
+    [
+      71,
+      15,
+      2,
+      0,
+      0,
+      10,
+      1,
+      7,
+      7,
+      8,
+      0,
+      1,
+      11,
+      4
+    ],
+    [
+      15,
+      64,
+      0,
+      0,
+      0,
+      7,
+      1,
+      5,
+      3,
+      10,
+      3,
+      0,
+      7,
+      1
+    ],
+    [
+      2,
+      0,
+      58,
+      7,
+      7,
+      4,
+      9,
+      8,
+      8,
+      5,
+      3,
+      5,
+      8,
+      9
+    ],
+    [
+      0,
+      0,
+      7,
+      55,
+      6,
+      3,
+      5,
+      3,
+      2,
+      1,
+      3,
+      6,
+      9,
+      2
+    ],
+    [
+      0,
+      0,
+      7,
+      6,
+      76,
+      11,
+      6,
+      14,
+      2,
+      4,
+      3,
+      5,
+      18,
+      2
+    ],
+    [
+      10,
+      7,
+      4,
+      3,
+      11,
+      87,
+      6,
+      12,
+      10,
+      6,
+      1,
+      4,
+      18,
+      1
+    ],
+    [
+      1,
+      1,
+      9,
+      5,
+      6,
+      6,
+      71,
+      12,
+      5,
+      3,
+      5,
+      4,
+      8,
+      3
+    ],
+    [
+      7,
+      5,
+      8,
+      3,
+      14,
+      12,
+      12,
+      145,
+      13,
+      10,
+      4,
+      2,
+      26,
+      12
+    ],
+    [
+      7,
+      3,
+      8,
+      2,
+      2,
+      10,
+      5,
+      13,
+      82,
+      22,
+      0,
+      0,
+      2,
+      9
+    ],
+    [
+      8,
+      10,
+      5,
+      1,
+      4,
+      6,
+      3,
+      10,
+      22,
+      92,
+      2,
+      0,
+      5,
+      9
+    ],
+    [
+      0,
+      3,
+      3,
+      3,
+      3,
+      1,
+      5,
+      4,
+      0,
+      2,
+      37,
+      0,
+      1,
+      3
+    ],
+    [
+      1,
+      0,
+      5,
+      6,
+      5,
+      4,
+      4,
+      2,
+      0,
+      0,
+      0,
+      52,
+      13,
+      2
+    ],
+    [
+      11,
+      7,
+      8,
+      9,
+      18,
+      18,
+      8,
+      26,
+      2,
+      5,
+      1,
+      13,
+      154,
+      11
+    ],
+    [
+      4,
+      1,
+      9,
+      2,
+      2,
+      1,
+      3,
+      12,
+      9,
+      9,
+      3,
+      2,
+      11,
+      61
+    ]
+  ],
+  "labels_per_training_paragraph": {
+    "1": 416,
+    "2": 214,
+    "3": 57,
+    "4": 20,
+    "0": 187,
+    "5": 2
+  },
+  "training_word_length_percentiles": [
+    2.0,
+    49.0,
+    96.0,
+    109.25,
+    159.14999999999986,
+    259.0
+  ],
+  "duplicate_long_text_groups": 7,
+  "conflicting_long_text_groups": 5,
+  "annotation_note": "Conflicts are reported, never silently relabeled. No synthetic augmentation is applied.",
+  "status": "passed",
+  "audit_version": 2,
+  "labeled_rows": 1288,
+  "development_rows": 558,
+  "truly_blank_text_rows": 0,
+  "invalid_label_rows": 0,
+  "invalid_offset_rows": 0,
+  "invalid_rows_removed": 0,
+  "blank_json_lines": {
+    "train.jsonl": 0,
+    "dev.jsonl": 0
+  },
+  "valid_no_frame_rows": 258,
+  "duplicate_annotation_keys": 0,
+  "train_development_long_text_overlap": 0,
+  "exact_input_duplicate_excess": 0,
+  "duplicate_text_details": [
+    {
+      "text": "\"this is unprecedented. when you add to this the destruction of infrastructure, we’re reaching a point where the camps are becoming uninhabitable,\" the director of west bank affairs in unrwa told the associated press.",
+      "conflicting_labels": true,
+      "rows": [
+        {
+          "index": 628,
+          "partition": "train",
+          "key": [
+            "EN_M_TRAIN_21.txt",
+            2873,
+            3090
+          ],
+          "title": "IOF kill three Palestinians as Resistance confronts West Bank assault",
+          "labels": [
+            "Quality_of_life"
+          ]
+        },
+        {
+          "index": 1071,
+          "partition": "train",
+          "key": [
+            "EN_M_TRAIN_13.txt",
+            916,
+            1133
+          ],
+          "title": "'Israel's' West Bank aggression triggers unprecedented displacement",
+          "labels": [
+            "Health_and_safety"
+          ]
+        }
+      ],
+      "action": "Keep separate source annotations: article/title context differs; all connected articles stay in one partition"
+    },
+    {
+      "text": "chernyshov said that kiev is developing measures to encourage people to return and cited statistics indicating that ukraine loses 300,000 people annually for reasons unrelated to the conflict. \"for post-conflict recovery and doubling ukraine's gdp within 10 years, it will be necessary to attract between 3.1 to 4.2 million repatriates and immigrants,\" he noted.",
+      "conflicting_labels": false,
+      "rows": [
+        {
+          "index": 672,
+          "partition": "test",
+          "key": [
+            "EN_M_TRAIN_72.txt",
+            1088,
+            1450
+          ],
+          "title": "Most Ukrainians abroad wont come home unity minister",
+          "labels": [
+            "Economic",
+            "Capacity_and_resources"
+          ]
+        },
+        {
+          "index": 1024,
+          "partition": "test",
+          "key": [
+            "EN_M_TRAIN_37.txt",
+            1153,
+            1515
+          ],
+          "title": "Most Ukrainians abroad wont come home minister",
+          "labels": [
+            "Economic",
+            "Capacity_and_resources"
+          ]
+        }
+      ],
+      "action": "Keep separate source annotations: article/title context differs; all connected articles stay in one partition"
+    },
+    {
+      "text": "astudyby ukrainian think tank the center for economic strategy (ces) published last week found that around 5.2 million ukrainian refugees remain abroad, of which 60% plan to settle outside their homeland. meanwhile, the share of those considering returning home had dropped to 43% by the end of 2024, compared to 74% in december 2022.",
+      "conflicting_labels": true,
+      "rows": [
+        {
+          "index": 673,
+          "partition": "test",
+          "key": [
+            "EN_M_TRAIN_72.txt",
+            1454,
+            1788
+          ],
+          "title": "Most Ukrainians abroad wont come home unity minister",
+          "labels": [
+            "Capacity_and_resources"
+          ]
+        },
+        {
+          "index": 1025,
+          "partition": "test",
+          "key": [
+            "EN_M_TRAIN_37.txt",
+            1519,
+            1853
+          ],
+          "title": "Most Ukrainians abroad wont come home minister",
+          "labels": []
+        }
+      ],
+      "action": "Keep separate source annotations: article/title context differs; all connected articles stay in one partition"
+    },
+    {
+      "text": "the exodus peaked in march 2022, when around 2.5 million people left the country within weeks. since then, the outflow has slowed, with around 300,000 people departing ukraine last year, the ces said. the agency estimates that up to 2.7 million ukrainians may choose to remain abroad permanently, even after the conflict ends.",
+      "conflicting_labels": false,
+      "rows": [
+        {
+          "index": 674,
+          "partition": "test",
+          "key": [
+            "EN_M_TRAIN_72.txt",
+            1792,
+            2118
+          ],
+          "title": "Most Ukrainians abroad wont come home unity minister",
+          "labels": [
+            "Capacity_and_resources"
+          ]
+        },
+        {
+          "index": 1026,
+          "partition": "test",
+          "key": [
+            "EN_M_TRAIN_37.txt",
+            1857,
+            2183
+          ],
+          "title": "Most Ukrainians abroad wont come home minister",
+          "labels": [
+            "Capacity_and_resources"
+          ]
+        }
+      ],
+      "action": "Keep separate source annotations: article/title context differs; all connected articles stay in one partition"
+    },
+    {
+      "text": "the majority of refugees are women and children, while germany and poland are the most popular destinations, a eurostatreportpublished earlier this month showed. the report also revealed that the share of adult men fleeing ukraine has jumped by nearly 10% over the past year amid the massive mobilization campaign.",
+      "conflicting_labels": true,
+      "rows": [
+        {
+          "index": 675,
+          "partition": "test",
+          "key": [
+            "EN_M_TRAIN_72.txt",
+            2122,
+            2436
+          ],
+          "title": "Most Ukrainians abroad wont come home unity minister",
+          "labels": []
+        },
+        {
+          "index": 1027,
+          "partition": "test",
+          "key": [
+            "EN_M_TRAIN_37.txt",
+            2187,
+            2501
+          ],
+          "title": "Most Ukrainians abroad wont come home minister",
+          "labels": [
+            "Capacity_and_resources",
+            "Security_and_defense"
+          ]
+        }
+      ],
+      "action": "Keep separate source annotations: article/title context differs; all connected articles stay in one partition"
+    },
+    {
+      "text": "this prolonged emigration could have devastating consequences for ukraine's economy. ces projects it could reduce the country's annual gdp by 5.1% to 7.8%. according to the think tank, the primary reasons ukrainians are not currently returning home include the ongoing security threats, destroyed housing, low living standards, and difficulties in securing employment in ukraine.",
+      "conflicting_labels": true,
+      "rows": [
+        {
+          "index": 676,
+          "partition": "test",
+          "key": [
+            "EN_M_TRAIN_72.txt",
+            2440,
+            2820
+          ],
+          "title": "Most Ukrainians abroad wont come home unity minister",
+          "labels": [
+            "Economic",
+            "Capacity_and_resources",
+            "Quality_of_life",
+            "Security_and_defense"
+          ]
+        },
+        {
+          "index": 1028,
+          "partition": "test",
+          "key": [
+            "EN_M_TRAIN_37.txt",
+            2505,
+            2885
+          ],
+          "title": "Most Ukrainians abroad wont come home minister",
+          "labels": [
+            "Quality_of_life",
+            "Security_and_defense"
+          ]
+        }
+      ],
+      "action": "Keep separate source annotations: article/title context differs; all connected articles stay in one partition"
+    },
+    {
+      "text": "now more than ever, the ability to speak our minds is crucial to the republic we cherish. if what you see on american thinker resonates with you, please consider supporting our work with a donation of as much or as little as you can give. every dollar contributed helps us pay our staff and keep our ideas heard and our voices strong. thank you.",
+      "conflicting_labels": true,
+      "rows": [
+        {
+          "index": 841,
+          "partition": "train",
+          "key": [
+            "EN_M_TRAIN_25.txt",
+            6111,
+            6457
+          ],
+          "title": "Ignoring the Real Threat of Islamofascism",
+          "labels": [
+            "Economic"
+          ]
+        },
+        {
+          "index": 930,
+          "partition": "train",
+          "key": [
+            "EN_M_TRAIN_64.txt",
+            5238,
+            5584
+          ],
+          "title": "Assessing Trump’s Gaza ‘Riviera’ proposal",
+          "labels": []
+        }
+      ],
+      "action": "Keep separate source annotations: article/title context differs; all connected articles stay in one partition"
+    }
+  ],
+  "offset_text_mismatch_details": [
+    {
+      "dataset": "labeled",
+      "index": 17,
+      "key": [
+        "EN_TEST_doc_4.txt",
+        3590,
+        3746
+      ],
+      "policy": "Use released companion paragraph text for training; preserve official keys"
+    },
+    {
+      "dataset": "labeled",
+      "index": 18,
+      "key": [
+        "EN_TEST_doc_4.txt",
+        4591,
+        4729
+      ],
+      "policy": "Use released companion paragraph text for training; preserve official keys"
+    },
+    {
+      "dataset": "labeled",
+      "index": 19,
+      "key": [
+        "EN_TEST_doc_4.txt",
+        5140,
+        5360
+      ],
+      "policy": "Use released companion paragraph text for training; preserve official keys"
+    },
+    {
+      "dataset": "labeled",
+      "index": 20,
+      "key": [
+        "EN_TEST_doc_4.txt",
+        5728,
+        5996
+      ],
+      "policy": "Use released companion paragraph text for training; preserve official keys"
+    },
+    {
+      "dataset": "labeled",
+      "index": 21,
+      "key": [
+        "EN_TEST_doc_4.txt",
+        5998,
+        6230
+      ],
+      "policy": "Use released companion paragraph text for training; preserve official keys"
+    },
+    {
+      "dataset": "labeled",
+      "index": 22,
+      "key": [
+        "EN_TEST_doc_4.txt",
+        7047,
+        7256
+      ],
+      "policy": "Use released companion paragraph text for training; preserve official keys"
+    },
+    {
+      "dataset": "labeled",
+      "index": 23,
+      "key": [
+        "EN_TEST_doc_5.txt",
+        0,
+        176
+      ],
+      "policy": "Use released companion paragraph text for training; preserve official keys"
+    },
+    {
+      "dataset": "labeled",
+      "index": 153,
+      "key": [
+        "EN_TEST_doc_33.txt",
+        2526,
+        2778
+      ],
+      "policy": "Use released companion paragraph text for training; preserve official keys"
+    },
+    {
+      "dataset": "labeled",
+      "index": 205,
+      "key": [
+        "EN_TEST_doc_43.txt",
+        2187,
+        2362
+      ],
+      "policy": "Use released companion paragraph text for training; preserve official keys"
+    },
+    {
+      "dataset": "labeled",
+      "index": 259,
+      "key": [
+        "EN_TRAIL_1.txt",
+        70,
+        568
+      ],
+      "policy": "Use released companion paragraph text for training; preserve official keys"
+    },
+    {
+      "dataset": "labeled",
+      "index": 260,
+      "key": [
+        "EN_TRAIL_1.txt",
+        574,
+        1303
+      ],
+      "policy": "Use released companion paragraph text for training; preserve official keys"
+    },
+    {
+      "dataset": "labeled",
+      "index": 261,
+      "key": [
+        "EN_TRAIL_1.txt",
+        1307,
+        2042
+      ],
+      "policy": "Use released companion paragraph text for training; preserve official keys"
+    },
+    {
+      "dataset": "labeled",
+      "index": 262,
+      "key": [
+        "EN_TRAIL_1.txt",
+        2046,
+        2761
+      ],
+      "policy": "Use released companion paragraph text for training; preserve official keys"
+    },
+    {
+      "dataset": "labeled",
+      "index": 263,
+      "key": [
+        "EN_TRAIL_1.txt",
+        2765,
+        3089
+      ],
+      "policy": "Use released companion paragraph text for training; preserve official keys"
+    },
+    {
+      "dataset": "labeled",
+      "index": 374,
+      "key": [
+        "EN_M_TRAIN_5.txt",
+        0,
+        81
+      ],
+      "policy": "Use released companion paragraph text for training; preserve official keys"
+    },
+    {
+      "dataset": "labeled",
+      "index": 375,
+      "key": [
+        "EN_M_TRAIN_5.txt",
+        85,
+        250
+      ],
+      "policy": "Use released companion paragraph text for training; preserve official keys"
+    },
+    {
+      "dataset": "labeled",
+      "index": 376,
+      "key": [
+        "EN_M_TRAIN_5.txt",
+        254,
+        555
+      ],
+      "policy": "Use released companion paragraph text for training; preserve official keys"
+    },
+    {
+      "dataset": "labeled",
+      "index": 377,
+      "key": [
+        "EN_M_TRAIN_5.txt",
+        559,
+        878
+      ],
+      "policy": "Use released companion paragraph text for training; preserve official keys"
+    },
+    {
+      "dataset": "labeled",
+      "index": 378,
+      "key": [
+        "EN_M_TRAIN_5.txt",
+        882,
+        1054
+      ],
+      "policy": "Use released companion paragraph text for training; preserve official keys"
+    },
+    {
+      "dataset": "labeled",
+      "index": 379,
+      "key": [
+        "EN_M_TRAIN_5.txt",
+        1058,
+        1217
+      ],
+      "policy": "Use released companion paragraph text for training; preserve official keys"
+    },
+    {
+      "dataset": "labeled",
+      "index": 380,
+      "key": [
+        "EN_M_TRAIN_5.txt",
+        1221,
+        1529
+      ],
+      "policy": "Use released companion paragraph text for training; preserve official keys"
+    },
+    {
+      "dataset": "labeled",
+      "index": 381,
+      "key": [
+        "EN_M_TRAIN_5.txt",
+        1533,
+        1858
+      ],
+      "policy": "Use released companion paragraph text for training; preserve official keys"
+    },
+    {
+      "dataset": "labeled",
+      "index": 382,
+      "key": [
+        "EN_M_TRAIN_5.txt",
+        1862,
+        2023
+      ],
+      "policy": "Use released companion paragraph text for training; preserve official keys"
+    },
+    {
+      "dataset": "labeled",
+      "index": 383,
+      "key": [
+        "EN_M_TRAIN_5.txt",
+        2027,
+        2361
+      ],
+      "policy": "Use released companion paragraph text for training; preserve official keys"
+    },
+    {
+      "dataset": "labeled",
+      "index": 384,
+      "key": [
+        "EN_M_TRAIN_5.txt",
+        2365,
+        2583
+      ],
+      "policy": "Use released companion paragraph text for training; preserve official keys"
+    },
+    {
+      "dataset": "labeled",
+      "index": 385,
+      "key": [
+        "EN_M_TRAIN_5.txt",
+        2587,
+        2777
+      ],
+      "policy": "Use released companion paragraph text for training; preserve official keys"
+    },
+    {
+      "dataset": "labeled",
+      "index": 386,
+      "key": [
+        "EN_M_TRAIN_5.txt",
+        2781,
+        3229
+      ],
+      "policy": "Use released companion paragraph text for training; preserve official keys"
+    },
+    {
+      "dataset": "labeled",
+      "index": 387,
+      "key": [
+        "EN_M_TRAIN_5.txt",
+        3233,
+        3538
+      ],
+      "policy": "Use released companion paragraph text for training; preserve official keys"
+    },
+    {
+      "dataset": "labeled",
+      "index": 388,
+      "key": [
+        "EN_M_TRAIN_5.txt",
+        3542,
+        3936
+      ],
+      "policy": "Use released companion paragraph text for training; preserve official keys"
+    },
+    {
+      "dataset": "labeled",
+      "index": 389,
+      "key": [
+        "EN_M_TRAIN_5.txt",
+        3940,
+        4157
+      ],
+      "policy": "Use released companion paragraph text for training; preserve official keys"
+    },
+    {
+      "dataset": "labeled",
+      "index": 390,
+      "key": [
+        "EN_M_TRAIN_5.txt",
+        4161,
+        4502
+      ],
+      "policy": "Use released companion paragraph text for training; preserve official keys"
+    },
+    {
+      "dataset": "labeled",
+      "index": 391,
+      "key": [
+        "EN_M_TRAIN_5.txt",
+        4506,
+        4877
+      ],
+      "policy": "Use released companion paragraph text for training; preserve official keys"
+    },
+    {
+      "dataset": "labeled",
+      "index": 392,
+      "key": [
+        "EN_M_TRAIN_5.txt",
+        4881,
+        5087
+      ],
+      "policy": "Use released companion paragraph text for training; preserve official keys"
+    },
+    {
+      "dataset": "labeled",
+      "index": 393,
+      "key": [
+        "EN_M_TRAIN_5.txt",
+        5091,
+        5311
+      ],
+      "policy": "Use released companion paragraph text for training; preserve official keys"
+    },
+    {
+      "dataset": "labeled",
+      "index": 394,
+      "key": [
+        "EN_M_TRAIN_5.txt",
+        5315,
+        5663
+      ],
+      "policy": "Use released companion paragraph text for training; preserve official keys"
+    },
+    {
+      "dataset": "labeled",
+      "index": 395,
+      "key": [
+        "EN_M_TRAIN_5.txt",
+        5667,
+        5856
+      ],
+      "policy": "Use released companion paragraph text for training; preserve official keys"
+    },
+    {
+      "dataset": "labeled",
+      "index": 396,
+      "key": [
+        "EN_M_TRAIN_5.txt",
+        5860,
+        6161
+      ],
+      "policy": "Use released companion paragraph text for training; preserve official keys"
+    },
+    {
+      "dataset": "labeled",
+      "index": 397,
+      "key": [
+        "EN_M_TRAIN_5.txt",
+        6165,
+        6352
+      ],
+      "policy": "Use released companion paragraph text for training; preserve official keys"
+    },
+    {
+      "dataset": "labeled",
+      "index": 398,
+      "key": [
+        "EN_M_TRAIN_5.txt",
+        6356,
+        6551
+      ],
+      "policy": "Use released companion paragraph text for training; preserve official keys"
+    },
+    {
+      "dataset": "labeled",
+      "index": 399,
+      "key": [
+        "EN_M_TRAIN_5.txt",
+        6555,
+        6689
+      ],
+      "policy": "Use released companion paragraph text for training; preserve official keys"
+    },
+    {
+      "dataset": "labeled",
+      "index": 400,
+      "key": [
+        "EN_M_TRAIN_5.txt",
+        6693,
+        6807
+      ],
+      "policy": "Use released companion paragraph text for training; preserve official keys"
+    },
+    {
+      "dataset": "labeled",
+      "index": 401,
+      "key": [
+        "EN_M_TRAIN_5.txt",
+        6811,
+        7244
+      ],
+      "policy": "Use released companion paragraph text for training; preserve official keys"
+    },
+    {
+      "dataset": "labeled",
+      "index": 402,
+      "key": [
+        "EN_M_TRAIN_5.txt",
+        7248,
+        7329
+      ],
+      "policy": "Use released companion paragraph text for training; preserve official keys"
+    },
+    {
+      "dataset": "labeled",
+      "index": 770,
+      "key": [
+        "EN_M_TRAIN_19.txt",
+        2135,
+        2643
+      ],
+      "policy": "Use released companion paragraph text for training; preserve official keys"
+    },
+    {
+      "dataset": "labeled",
+      "index": 771,
+      "key": [
+        "EN_M_TRAIN_19.txt",
+        2647,
+        3021
+      ],
+      "policy": "Use released companion paragraph text for training; preserve official keys"
+    },
+    {
+      "dataset": "labeled",
+      "index": 772,
+      "key": [
+        "EN_M_TRAIN_19.txt",
+        3025,
+        3477
+      ],
+      "policy": "Use released companion paragraph text for training; preserve official keys"
+    },
+    {
+      "dataset": "labeled",
+      "index": 889,
+      "key": [
+        "EN_M_TRAIN_2.txt",
+        0,
+        63
+      ],
+      "policy": "Use released companion paragraph text for training; preserve official keys"
+    },
+    {
+      "dataset": "labeled",
+      "index": 890,
+      "key": [
+        "EN_M_TRAIN_2.txt",
+        67,
+        196
+      ],
+      "policy": "Use released companion paragraph text for training; preserve official keys"
+    },
+    {
+      "dataset": "labeled",
+      "index": 891,
+      "key": [
+        "EN_M_TRAIN_2.txt",
+        200,
+        413
+      ],
+      "policy": "Use released companion paragraph text for training; preserve official keys"
+    },
+    {
+      "dataset": "labeled",
+      "index": 892,
+      "key": [
+        "EN_M_TRAIN_2.txt",
+        417,
+        542
+      ],
+      "policy": "Use released companion paragraph text for training; preserve official keys"
+    },
+    {
+      "dataset": "labeled",
+      "index": 893,
+      "key": [
+        "EN_M_TRAIN_2.txt",
+        546,
+        877
+      ],
+      "policy": "Use released companion paragraph text for training; preserve official keys"
+    },
+    {
+      "dataset": "labeled",
+      "index": 894,
+      "key": [
+        "EN_M_TRAIN_2.txt",
+        881,
+        1244
+      ],
+      "policy": "Use released companion paragraph text for training; preserve official keys"
+    },
+    {
+      "dataset": "labeled",
+      "index": 895,
+      "key": [
+        "EN_M_TRAIN_2.txt",
+        1248,
+        1287
+      ],
+      "policy": "Use released companion paragraph text for training; preserve official keys"
+    },
+    {
+      "dataset": "labeled",
+      "index": 896,
+      "key": [
+        "EN_M_TRAIN_2.txt",
+        1291,
+        1662
+      ],
+      "policy": "Use released companion paragraph text for training; preserve official keys"
+    },
+    {
+      "dataset": "labeled",
+      "index": 897,
+      "key": [
+        "EN_M_TRAIN_2.txt",
+        1666,
+        2019
+      ],
+      "policy": "Use released companion paragraph text for training; preserve official keys"
+    },
+    {
+      "dataset": "labeled",
+      "index": 898,
+      "key": [
+        "EN_M_TRAIN_2.txt",
+        2023,
+        2300
+      ],
+      "policy": "Use released companion paragraph text for training; preserve official keys"
+    },
+    {
+      "dataset": "labeled",
+      "index": 899,
+      "key": [
+        "EN_M_TRAIN_2.txt",
+        2304,
+        2657
+      ],
+      "policy": "Use released companion paragraph text for training; preserve official keys"
+    },
+    {
+      "dataset": "labeled",
+      "index": 1121,
+      "key": [
+        "EN_M_TRAIN_6.txt",
+        0,
+        71
+      ],
+      "policy": "Use released companion paragraph text for training; preserve official keys"
+    },
+    {
+      "dataset": "labeled",
+      "index": 1122,
+      "key": [
+        "EN_M_TRAIN_6.txt",
+        75,
+        241
+      ],
+      "policy": "Use released companion paragraph text for training; preserve official keys"
+    },
+    {
+      "dataset": "labeled",
+      "index": 1123,
+      "key": [
+        "EN_M_TRAIN_6.txt",
+        245,
+        522
+      ],
+      "policy": "Use released companion paragraph text for training; preserve official keys"
+    },
+    {
+      "dataset": "labeled",
+      "index": 1124,
+      "key": [
+        "EN_M_TRAIN_6.txt",
+        526,
+        684
+      ],
+      "policy": "Use released companion paragraph text for training; preserve official keys"
+    },
+    {
+      "dataset": "labeled",
+      "index": 1125,
+      "key": [
+        "EN_M_TRAIN_6.txt",
+        688,
+        952
+      ],
+      "policy": "Use released companion paragraph text for training; preserve official keys"
+    },
+    {
+      "dataset": "labeled",
+      "index": 1126,
+      "key": [
+        "EN_M_TRAIN_6.txt",
+        956,
+        989
+      ],
+      "policy": "Use released companion paragraph text for training; preserve official keys"
+    },
+    {
+      "dataset": "labeled",
+      "index": 1127,
+      "key": [
+        "EN_M_TRAIN_6.txt",
+        993,
+        1125
+      ],
+      "policy": "Use released companion paragraph text for training; preserve official keys"
+    },
+    {
+      "dataset": "labeled",
+      "index": 1128,
+      "key": [
+        "EN_M_TRAIN_6.txt",
+        1129,
+        1464
+      ],
+      "policy": "Use released companion paragraph text for training; preserve official keys"
+    },
+    {
+      "dataset": "labeled",
+      "index": 1129,
+      "key": [
+        "EN_M_TRAIN_6.txt",
+        1468,
+        1541
+      ],
+      "policy": "Use released companion paragraph text for training; preserve official keys"
+    },
+    {
+      "dataset": "labeled",
+      "index": 1130,
+      "key": [
+        "EN_M_TRAIN_6.txt",
+        1545,
+        1746
+      ],
+      "policy": "Use released companion paragraph text for training; preserve official keys"
+    },
+    {
+      "dataset": "labeled",
+      "index": 1131,
+      "key": [
+        "EN_M_TRAIN_6.txt",
+        1750,
+        1790
+      ],
+      "policy": "Use released companion paragraph text for training; preserve official keys"
+    },
+    {
+      "dataset": "labeled",
+      "index": 1132,
+      "key": [
+        "EN_M_TRAIN_6.txt",
+        1794,
+        2265
+      ],
+      "policy": "Use released companion paragraph text for training; preserve official keys"
+    },
+    {
+      "dataset": "labeled",
+      "index": 1133,
+      "key": [
+        "EN_M_TRAIN_6.txt",
+        2269,
+        2484
+      ],
+      "policy": "Use released companion paragraph text for training; preserve official keys"
+    },
+    {
+      "dataset": "labeled",
+      "index": 1134,
+      "key": [
+        "EN_M_TRAIN_6.txt",
+        2488,
+        2713
+      ],
+      "policy": "Use released companion paragraph text for training; preserve official keys"
+    },
+    {
+      "dataset": "labeled",
+      "index": 1135,
+      "key": [
+        "EN_M_TRAIN_6.txt",
+        2717,
+        3220
+      ],
+      "policy": "Use released companion paragraph text for training; preserve official keys"
+    }
+  ],
+  "label_support_by_partition": {
+    "train": {
+      "Economic": 71,
+      "Capacity_and_resources": 64,
+      "Morality": 58,
+      "Fairness_and_equality": 55,
+      "Legality_Constitutionality_and_jurisprudence": 76,
+      "Policy_prescription_and_evaluation": 87,
+      "Crime_and_punishment": 71,
+      "Security_and_defense": 145,
+      "Health_and_safety": 82,
+      "Quality_of_life": 92,
+      "Cultural_identity": 37,
+      "Public_opinion": 52,
+      "Political": 154,
+      "External_regulation_and_reputation": 61
+    },
+    "validation": {
+      "Economic": 35,
+      "Capacity_and_resources": 18,
+      "Morality": 8,
+      "Fairness_and_equality": 7,
+      "Legality_Constitutionality_and_jurisprudence": 9,
+      "Policy_prescription_and_evaluation": 13,
+      "Crime_and_punishment": 11,
+      "Security_and_defense": 30,
+      "Health_and_safety": 35,
+      "Quality_of_life": 11,
+      "Cultural_identity": 7,
+      "Public_opinion": 6,
+      "Political": 48,
+      "External_regulation_and_reputation": 17
+    },
+    "test": {
+      "Economic": 12,
+      "Capacity_and_resources": 18,
+      "Morality": 10,
+      "Fairness_and_equality": 10,
+      "Legality_Constitutionality_and_jurisprudence": 9,
+      "Policy_prescription_and_evaluation": 15,
+      "Crime_and_punishment": 8,
+      "Security_and_defense": 44,
+      "Health_and_safety": 16,
+      "Quality_of_life": 18,
+      "Cultural_identity": 4,
+      "Public_opinion": 7,
+      "Political": 12,
+      "External_regulation_and_reputation": 18
+    }
+  },
+  "article_counts": {
+    "train": 101,
+    "validation": 23,
+    "test": 26
+  },
+  "retained_no_frame_policy": "An empty label list is a valid no-frame target and must remain in training/evaluation.",
+  "cleaning_decision": "No confirmed invalid or blank rows exist. Keep original data and fixed split; no score-driven deletions.",
+  "data_limitations": "Small labeled corpus, rare labels, and differing annotations for repeated text require careful validation."
+}

@@ -1,0 +1,222 @@
+{
+  "selected": {
+    "method": "regularized_per_label",
+    "temperature": 1.25,
+    "threshold": [
+      0.1146153846153846,
+      0.11794642857142855,
+      0.15999999999999998,
+      0.15999999999999998,
+      0.16626373626373625,
+      0.19347176079734216,
+      0.12243902439024387,
+      0.285,
+      0.1146153846153846,
+      0.2270731707317073,
+      0.15999999999999998,
+      0.15999999999999998,
+      0.15999999999999998,
+      0.1496656534954407
+    ],
+    "micro_precision": 0.375,
+    "micro_recall": 0.4463667820069204,
+    "micro_f1": 0.4075829383886256,
+    "macro_precision": 0.40986854147655366,
+    "macro_recall": 0.3223357416004474,
+    "macro_f1": 0.2907808194588136,
+    "hamming_loss": 0.10536522301228184,
+    "exact_match_accuracy": 0.20361990950226244
+  },
+  "candidates": [
+    {
+      "temperature": 1.0,
+      "threshold": 0.12,
+      "micro_f1": 0.3295638126009693,
+      "micro_precision": 0.3090909090909091,
+      "micro_recall": 0.35294117647058826,
+      "macro_precision": 0.4535971757710888,
+      "macro_recall": 0.2567528821940586,
+      "macro_f1": 0.2321077350819118,
+      "hamming_loss": 0.11473820297349709,
+      "exact_match_accuracy": 0.167420814479638,
+      "method": "global"
+    },
+    {
+      "method": "regularized_per_label",
+      "temperature": 1.0,
+      "threshold": [
+        0.06615384615384615,
+        0.08249999999999999,
+        0.12,
+        0.12,
+        0.12,
+        0.14267441860465116,
+        0.12,
+        0.245,
+        0.07961538461538462,
+        0.18036585365853658,
+        0.12,
+        0.12,
+        0.10461538461538461,
+        0.10191489361702127
+      ],
+      "micro_precision": 0.38181818181818183,
+      "micro_recall": 0.4359861591695502,
+      "micro_f1": 0.407108239095315,
+      "macro_precision": 0.4829549495933198,
+      "macro_recall": 0.30425203336968043,
+      "macro_f1": 0.28389114148159,
+      "hamming_loss": 0.10180995475113122,
+      "exact_match_accuracy": 0.21266968325791855
+    },
+    {
+      "temperature": 1.25,
+      "threshold": 0.15999999999999998,
+      "micro_f1": 0.3271604938271605,
+      "micro_precision": 0.29526462395543174,
+      "micro_recall": 0.36678200692041524,
+      "macro_precision": 0.3694180034524862,
+      "macro_recall": 0.2683065463947817,
+      "macro_f1": 0.2295170563793528,
+      "hamming_loss": 0.12314156431803491,
+      "exact_match_accuracy": 0.12669683257918551,
+      "method": "global"
+    },
+    {
+      "method": "regularized_per_label",
+      "temperature": 1.25,
+      "threshold": [
+        0.1146153846153846,
+        0.11794642857142855,
+        0.15999999999999998,
+        0.15999999999999998,
+        0.16626373626373625,
+        0.19347176079734216,
+        0.12243902439024387,
+        0.285,
+        0.1146153846153846,
+        0.2270731707317073,
+        0.15999999999999998,
+        0.15999999999999998,
+        0.15999999999999998,
+        0.1496656534954407
+      ],
+      "micro_precision": 0.375,
+      "micro_recall": 0.4463667820069204,
+      "micro_f1": 0.4075829383886256,
+      "macro_precision": 0.40986854147655366,
+      "macro_recall": 0.3223357416004474,
+      "macro_f1": 0.2907808194588136,
+      "hamming_loss": 0.10536522301228184,
+      "exact_match_accuracy": 0.20361990950226244
+    }
+  ],
+  "per_label": [
+    {
+      "label": "Economic",
+      "precision": 0.4807692307692308,
+      "recall": 0.7142857142857143,
+      "f1": 0.5747126436781609,
+      "support": 35
+    },
+    {
+      "label": "Capacity_and_resources",
+      "precision": 0.28,
+      "recall": 0.3888888888888889,
+      "f1": 0.32558139534883723,
+      "support": 18
+    },
+    {
+      "label": "Morality",
+      "precision": 1.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 8
+    },
+    {
+      "label": "Fairness_and_equality",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 7
+    },
+    {
+      "label": "Legality_Constitutionality_and_jurisprudence",
+      "precision": 0.5,
+      "recall": 0.3333333333333333,
+      "f1": 0.4,
+      "support": 9
+    },
+    {
+      "label": "Policy_prescription_and_evaluation",
+      "precision": 0.25,
+      "recall": 0.3076923076923077,
+      "f1": 0.27586206896551724,
+      "support": 13
+    },
+    {
+      "label": "Crime_and_punishment",
+      "precision": 0.23529411764705882,
+      "recall": 0.36363636363636365,
+      "f1": 0.2857142857142857,
+      "support": 11
+    },
+    {
+      "label": "Security_and_defense",
+      "precision": 0.34375,
+      "recall": 0.36666666666666664,
+      "f1": 0.3548387096774194,
+      "support": 30
+    },
+    {
+      "label": "Health_and_safety",
+      "precision": 0.45454545454545453,
+      "recall": 0.5714285714285714,
+      "f1": 0.5063291139240507,
+      "support": 35
+    },
+    {
+      "label": "Quality_of_life",
+      "precision": 0.5,
+      "recall": 0.45454545454545453,
+      "f1": 0.47619047619047616,
+      "support": 11
+    },
+    {
+      "label": "Cultural_identity",
+      "precision": 1.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 7
+    },
+    {
+      "label": "Public_opinion",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 6
+    },
+    {
+      "label": "Political",
+      "precision": 0.3793103448275862,
+      "recall": 0.6875,
+      "f1": 0.4888888888888889,
+      "support": 48
+    },
+    {
+      "label": "External_regulation_and_reputation",
+      "precision": 0.4166666666666667,
+      "recall": 0.29411764705882354,
+      "f1": 0.3448275862068966,
+      "support": 17
+    },
+    {
+      "label": "None",
+      "precision": 0.3076923076923077,
+      "recall": 0.35294117647058826,
+      "f1": 0.3287671232876712,
+      "support": 34
+    }
+  ],
+  "scope": "Validation only; no test probabilities or labels used"
+}

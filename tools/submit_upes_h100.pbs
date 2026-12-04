@@ -1,0 +1,20 @@
+#!/bin/bash -l
+#PBS -N semeval_h100
+#PBS -q gpu
+#PBS -l select=1:ncpus=5:ngpus=1:mem=32gb
+#PBS -l walltime=08:00:00
+#PBS -j oe
+#PBS -o semeval_h100_job.log
+
+set -e
+cd "$HOME"
+source /home/soft/anaconda3/etc/profile.d/conda.sh
+conda activate "$HOME/semeval-conda"
+module load cuda/12.8
+
+python -u "$HOME/SemEval2027_Run_Once_Fixed.py" \
+    --project-dir "$HOME/semeval_gpu_v3" \
+    --profile h100 \
+    --max-length 512 \
+    --max-hours 6 \
+    --offline

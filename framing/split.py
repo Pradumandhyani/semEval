@@ -8,7 +8,7 @@ from .common import load_rows, dump_json
 from .metrics import encode
 
 
-def make_split(rows):
+def article_groups(rows):
     # Merge articles with duplicate long paragraphs or the same normalized title.
     parent = list(range(len(rows)))
     def find(i):
@@ -32,7 +32,18 @@ def make_split(rows):
     groups = {}
     for i in range(len(rows)):
         groups.setdefault(find(i), []).append(i)
-    groups = list(groups.values())
+    return list(groups.values())
+
+
+def article_group_ids(rows):
+    result=np.empty(len(rows),dtype=np.int64)
+    for group,indices in enumerate(article_groups(rows)):
+        result[indices]=group
+    return result
+
+
+def make_split(rows):
+    groups=article_groups(rows)
     labels = encode(rows)
     aggregated = np.asarray([np.max(labels[g], axis=0) for g in groups])
     splitter = MultilabelStratifiedShuffleSplit(n_splits=1, test_size=0.15, random_state=2027)

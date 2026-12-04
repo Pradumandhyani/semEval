@@ -4,7 +4,9 @@ import json
 from pathlib import Path
 import numpy as np
 from .common import LABELS,read_text,read_tsv,write_predictions,validate_and_zip
-from .train_gpu import predict_checkpoint
+from .train_experiments import predict_checkpoint
+from .optimization import apply
+from .candidates import predict_baseline
 
 
 def main():
@@ -28,9 +30,18 @@ def main():
         if row['end']>len(raw):
             raise ValueError(f'Invalid offset for {name}')
         row.update(text=raw[row['start']:row['end']],title=raw.splitlines()[0])
-    probabilities=np.mean([predict_checkpoint(Path(directory),rows,metadata['max_length'],metadata['batch_size'])
-                           for directory in metadata['models']],axis=0)
-    predictions=[[LABELS[j] for j in np.flatnonzero(row>=metadata['threshold'])] for row in probabilities]
+    weights=metadata.get('weights',[1/len(metadata['models'])]*len(metadata['models']))
+    lengths=metadata.get('model_max_lengths',[metadata['max_length']]*len(metadata['models']))
+    probabilities=[]
+    model_types=metadata.get('model_types',['transformer']*len(metadata['models']))
+    for directory,length,kind in zip(metadata['models'],lengths,model_types):
+        path=Path(directory)
+        if metadata.get('paths_relative_to_metadata'):
+            path=args.model.parent/path
+        probabilities.append(predict_baseline(path,rows) if kind=='baseline' else
+                             predict_checkpoint(path,rows,length,metadata['batch_size']))
+    combined=sum(weight*p for weight,p in zip(weights,probabilities))
+    predictions=[[LABELS[j] for j in np.flatnonzero(row)] for row in apply(combined,metadata)]
     write_predictions(args.output,rows,predictions)
     print(validate_and_zip(args.output,args.target,args.zip))
 

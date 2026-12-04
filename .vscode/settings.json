@@ -6,7 +6,6 @@
   },
   "search.exclude": {
     ".venv": true,
-    "_original_archives": true,
     "models": true
   }
 }
