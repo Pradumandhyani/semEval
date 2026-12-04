@@ -1,6 +1,6 @@
 """Self-contained server/Colab GPU launcher; build_colab.py embeds the corpus."""
 PROFILE = 'h100'  # Profile used for the submitted English ensemble.
-MAX_LENGTH = 512
+MAX_LENGTH = 256  # Fallback for optional older profiles; H100 uses 512 below.
 MAX_HOURS = 6.0  # Per-invocation training budget, excluding setup/final inference.
 PROJECT_DIRECTORY = None  # Local default: ./semeval_gpu_v3
 USE_GOOGLE_DRIVE = True  # Used only inside Google Colab.

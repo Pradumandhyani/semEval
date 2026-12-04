@@ -6,6 +6,7 @@
   },
   "search.exclude": {
     ".venv": true,
+    "_cleanup_archive": true,
     "models": true
   }
 }

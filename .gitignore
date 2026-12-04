@@ -6,4 +6,5 @@ models/
 *.zip
 data/
 _original_archives/
+_cleanup_archive/
 

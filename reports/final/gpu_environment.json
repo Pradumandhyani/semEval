@@ -1,0 +1,8 @@
+{
+  "torch": "2.6.0+cu126",
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "memory_gb": 79.1895751953125,
+  "precision": "torch.bfloat16",
+  "profile": "h100",
+  "data_fingerprint": "592532852e4bf8352bde62070a1a4dc7ab55e4ab8bf9fba79fbc560349661814"
+}

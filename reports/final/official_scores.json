@@ -1,0 +1,38 @@
+{
+  "task": "SemEval 2027 Task 9",
+  "subtask": 1,
+  "language": "English",
+  "phase": "development",
+  "rows": 558,
+  "competition_scores": {
+    "micro_f1": 0.3953,
+    "macro_f1": 0.29381
+  },
+  "score_source": "User-reported competition evaluator result; not independently fetched from the leaderboard",
+  "reported_date": "2026-12-04",
+  "submission": "outputs/submission_h100_en_dev.zip",
+  "submission_sha256": "67011502f1fdd08667f9cf8de184875fb110fe6ce700f34618f514b962d56646",
+  "prediction_sha256": "fb645d475bf15e4ab162d7d3c99dc305a6ae56d8e37d2a3b493353d8398a6b8e",
+  "gpu_report_archive": "reports/training_reports_h100.zip",
+  "gpu_report_archive_sha256": "0a5fa3d1fa4f984bec22f31fc56af1ac577c5e15c60db345bf302e4ef1083a6a",
+  "members": [
+    "full_roberta_large_bce",
+    "full_base_bce_title"
+  ],
+  "weights": [
+    0.5,
+    0.5
+  ],
+  "local_diagnostic_test": {
+    "micro_precision": 0.2806451612903226,
+    "micro_recall": 0.36554621848739494,
+    "micro_f1": 0.3175182481751825,
+    "macro_precision": 0.3917825629693202,
+    "macro_recall": 0.31357311857311854,
+    "macro_f1": 0.23752843182517772,
+    "hamming_loss": 0.13784461152882205,
+    "exact_match_accuracy": 0.1111111111111111
+  },
+  "article_grouped_validation_micro_f1": 0.41642228739002934,
+  "weights_location": "GPU server only; see GPU_RUN_GUIDE.md for the two selected checkpoint download commands"
+}

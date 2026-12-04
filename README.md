@@ -77,7 +77,8 @@ After editing the source, regenerate the single uploadable launcher:
 
 Duplicate notebooks/runners, superseded baseline submissions, temporary
 selection reviews, multilingual source archives and archive-restoration
-utilities were removed from this local workspace. The prepared English
+utilities are in `_cleanup_archive/2026-12-04/` for recovery. They are excluded
+from the active project and generated GPU launcher. The prepared English
 corpus, submitted ZIP and downloaded GPU report archive were retained.
 This cleanup does not change files on the GPU server. Keep the embedded
 corpus and model files private where required by the dataset terms.

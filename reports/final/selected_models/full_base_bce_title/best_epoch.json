@@ -1,0 +1,7 @@
+{
+  "epoch": 4,
+  "training_loss": 0.2824803612987447,
+  "elapsed_seconds": 46.925926111638546,
+  "peak_gpu_memory_gb": 8.190297603607178,
+  "checkpoint": "epoch_4"
+}

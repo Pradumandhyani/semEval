@@ -22,8 +22,8 @@ To download them, run in Windows PowerShell:
 New-Item -ItemType Directory -Force "D:\PHD\RM\semEval\models\h100_v5_512\final\full_roberta_large_bce"
 New-Item -ItemType Directory -Force "D:\PHD\RM\semEval\models\h100_v5_512\final\full_base_bce_title"
 scp lakshay.sharma@10.16.1.50:/home/lakshay.sharma/semeval_gpu_v3/models/h100_v5_512/inference.json "D:\PHD\RM\semEval\models\h100_v5_512\inference.json"
-scp -r lakshay.sharma@10.16.1.50:/home/lakshay.sharma/semeval_gpu_v3/models/h100_v5_512/final/full_roberta_large_bce/epoch_5 "D:\PHD\RM\semEval\models\h100_v5_512\final\full_roberta_large_bce\"
-scp -r lakshay.sharma@10.16.1.50:/home/lakshay.sharma/semeval_gpu_v3/models/h100_v5_512/final/full_base_bce_title/epoch_4 "D:\PHD\RM\semEval\models\h100_v5_512\final\full_base_bce_title\"
+scp -r lakshay.sharma@10.16.1.50:/home/lakshay.sharma/semeval_gpu_v3/models/h100_v5_512/final/full_roberta_large_bce/epoch_5 "D:\PHD\RM\semEval\models\h100_v5_512\final\full_roberta_large_bce"
+scp -r lakshay.sharma@10.16.1.50:/home/lakshay.sharma/semeval_gpu_v3/models/h100_v5_512/final/full_base_bce_title/epoch_4 "D:\PHD\RM\semEval\models\h100_v5_512\final\full_base_bce_title"
 ```
 
 These downloads include several GB of model weights. Metadata copied into

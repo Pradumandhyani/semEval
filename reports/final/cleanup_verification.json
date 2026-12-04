@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "tests_passed": 31,
+  "embedded_files": 244,
+  "preserved_files_verified": 221,
+  "submission_rows": 558,
+  "submitted_zip_unchanged": true,
+  "english_data_unchanged": true,
+  "submission_sha256": "67011502f1fdd08667f9cf8de184875fb110fe6ce700f34618f514b962d56646",
+  "recovered_old_paths": 26,
+  "archived_megabytes": 334.16,
+  "recovery_directory": "_cleanup_archive/2026-12-04",
+  "permanent_deletion": false,
+  "scope": "Local workspace; GPU server unchanged"
+}

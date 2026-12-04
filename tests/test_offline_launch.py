@@ -80,7 +80,7 @@ class LauncherModeTests(unittest.TestCase):
         self.assertIn('--select-only',training)
         self.assertIn('--output-dir',training)
         output=training[training.index('--out')+1]
-        self.assertIn('selection_v4_',output)
+        self.assertIn('h100_selection_v5_512',output)
 
 
 @unittest.skipUnless(importlib.util.find_spec('torch') and importlib.util.find_spec('transformers'),

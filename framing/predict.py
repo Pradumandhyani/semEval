@@ -11,7 +11,7 @@ from .candidates import predict_baseline
 
 def main():
     p=argparse.ArgumentParser()
-    p.add_argument('--model',type=Path,default=Path('models/deberta/inference.json'))
+    p.add_argument('--model',type=Path,default=Path('models/h100_v5_512/inference.json'))
     p.add_argument('--articles',type=Path,required=True)
     p.add_argument('--target',type=Path,required=True)
     p.add_argument('--output',type=Path,default=Path('outputs/subtask_1_best_prediction.txt'))

@@ -1,0 +1,234 @@
+{
+  "selected": {
+    "members": [
+      "full_roberta_large_bce",
+      "full_base_bce_title"
+    ],
+    "weights": [
+      0.5,
+      0.5
+    ],
+    "method": "regularized_per_label",
+    "temperature": 1.0,
+    "threshold": [
+      0.09593063556230984,
+      0.17146496357662333,
+      0.1252997517585754,
+      0.1252997517585754,
+      0.1252997517585754,
+      0.16251821710025746,
+      0.1310930001486469,
+      0.18685336751597265,
+      0.09593063556230984,
+      0.1651374014495557,
+      0.1252997517585754,
+      0.1252997517585754,
+      0.13858776205188622,
+      0.1252997517585754
+    ],
+    "micro_precision": 0.361323155216285,
+    "micro_recall": 0.4913494809688581,
+    "micro_f1": 0.41642228739002934,
+    "macro_precision": 0.4781595915950938,
+    "macro_recall": 0.33247389320918735,
+    "macro_f1": 0.27830218128019596,
+    "hamming_loss": 0.11667744020685197,
+    "exact_match_accuracy": 0.18552036199095023,
+    "calibration_strategy": "per_label",
+    "calibration_folds": 4,
+    "selection_basis": "article_grouped_calibration_cv",
+    "full_validation_scores": {
+      "micro_precision": 0.3968253968253968,
+      "micro_recall": 0.5190311418685121,
+      "micro_f1": 0.4497751124437781,
+      "macro_precision": 0.50913123827854,
+      "macro_recall": 0.34961409505527147,
+      "macro_f1": 0.2992085453135569,
+      "hamming_loss": 0.10827407886231416,
+      "exact_match_accuracy": 0.21266968325791855
+    },
+    "threshold_trials": [
+      {
+        "strategy": "global",
+        "micro_precision": 0.3,
+        "micro_recall": 0.47750865051903113,
+        "micro_f1": 0.3684913217623498,
+        "macro_precision": 0.45231946502571646,
+        "macro_recall": 0.33964231846584786,
+        "macro_f1": 0.2577357806591207,
+        "hamming_loss": 0.13994828700711054,
+        "exact_match_accuracy": 0.13122171945701358
+      },
+      {
+        "strategy": "global_temperature",
+        "micro_precision": 0.3,
+        "micro_recall": 0.47750865051903113,
+        "micro_f1": 0.3684913217623498,
+        "macro_precision": 0.45231946502571646,
+        "macro_recall": 0.33964231846584786,
+        "macro_f1": 0.2577357806591207,
+        "hamming_loss": 0.13994828700711054,
+        "exact_match_accuracy": 0.13122171945701358
+      },
+      {
+        "strategy": "per_label",
+        "micro_precision": 0.361323155216285,
+        "micro_recall": 0.4913494809688581,
+        "micro_f1": 0.41642228739002934,
+        "macro_precision": 0.4781595915950938,
+        "macro_recall": 0.33247389320918735,
+        "macro_f1": 0.27830218128019596,
+        "hamming_loss": 0.11667744020685197,
+        "exact_match_accuracy": 0.18552036199095023
+      },
+      {
+        "strategy": "per_label_temperature",
+        "micro_precision": 0.361323155216285,
+        "micro_recall": 0.4913494809688581,
+        "micro_f1": 0.41642228739002934,
+        "macro_precision": 0.4781595915950938,
+        "macro_recall": 0.33247389320918735,
+        "macro_f1": 0.27830218128019596,
+        "hamming_loss": 0.11667744020685197,
+        "exact_match_accuracy": 0.18552036199095023
+      }
+    ]
+  },
+  "heldout_test": {
+    "micro_precision": 0.2806451612903226,
+    "micro_recall": 0.36554621848739494,
+    "micro_f1": 0.3175182481751825,
+    "macro_precision": 0.3917825629693202,
+    "macro_recall": 0.31357311857311854,
+    "macro_f1": 0.23752843182517772,
+    "hamming_loss": 0.13784461152882205,
+    "exact_match_accuracy": 0.1111111111111111
+  },
+  "per_label": [
+    {
+      "label": "Economic",
+      "precision": 0.3076923076923077,
+      "recall": 1.0,
+      "f1": 0.47058823529411764,
+      "support": 12
+    },
+    {
+      "label": "Capacity_and_resources",
+      "precision": 0.2857142857142857,
+      "recall": 0.1111111111111111,
+      "f1": 0.16,
+      "support": 18
+    },
+    {
+      "label": "Morality",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 10
+    },
+    {
+      "label": "Fairness_and_equality",
+      "precision": 0.3333333333333333,
+      "recall": 0.1,
+      "f1": 0.15384615384615385,
+      "support": 10
+    },
+    {
+      "label": "Legality_Constitutionality_and_jurisprudence",
+      "precision": 0.375,
+      "recall": 0.3333333333333333,
+      "f1": 0.35294117647058826,
+      "support": 9
+    },
+    {
+      "label": "Policy_prescription_and_evaluation",
+      "precision": 0.42857142857142855,
+      "recall": 0.2,
+      "f1": 0.2727272727272727,
+      "support": 15
+    },
+    {
+      "label": "Crime_and_punishment",
+      "precision": 0.2222222222222222,
+      "recall": 0.25,
+      "f1": 0.23529411764705882,
+      "support": 8
+    },
+    {
+      "label": "Security_and_defense",
+      "precision": 0.43333333333333335,
+      "recall": 0.5909090909090909,
+      "f1": 0.5,
+      "support": 44
+    },
+    {
+      "label": "Health_and_safety",
+      "precision": 0.17857142857142858,
+      "recall": 0.625,
+      "f1": 0.2777777777777778,
+      "support": 16
+    },
+    {
+      "label": "Quality_of_life",
+      "precision": 0.25806451612903225,
+      "recall": 0.4444444444444444,
+      "f1": 0.32653061224489793,
+      "support": 18
+    },
+    {
+      "label": "Cultural_identity",
+      "precision": 1.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 4
+    },
+    {
+      "label": "Public_opinion",
+      "precision": 1.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "support": 7
+    },
+    {
+      "label": "Political",
+      "precision": 0.12280701754385964,
+      "recall": 0.5833333333333334,
+      "f1": 0.2028985507246377,
+      "support": 12
+    },
+    {
+      "label": "External_regulation_and_reputation",
+      "precision": 0.5714285714285714,
+      "recall": 0.2222222222222222,
+      "f1": 0.32,
+      "support": 18
+    },
+    {
+      "label": "None",
+      "precision": 0.36,
+      "recall": 0.24324324324324326,
+      "f1": 0.2903225806451613,
+      "support": 37
+    }
+  ],
+  "baseline_heldout_test": {
+    "micro_precision": 0.29069767441860467,
+    "micro_recall": 0.31512605042016806,
+    "micro_f1": 0.3024193548387097,
+    "macro_precision": 0.32684642066995007,
+    "macro_recall": 0.22183521183521185,
+    "macro_f1": 0.20903062715052584,
+    "hamming_loss": 0.12280701754385964,
+    "exact_match_accuracy": 0.15204678362573099
+  },
+  "budget_paused": false,
+  "target_micro_f1": 0.7,
+  "evaluation_scope": "Training-partition models; full-data fitted models are used only for development prediction.",
+  "note": "Article-disjoint local test; selection uses validation only. Not a hidden competition score.",
+  "test_status": "Previously inspected local test: diagnostic reevaluation, not a fresh final test. Further selection must use validation only.",
+  "heldout_improvement_over_baseline": {
+    "micro_f1": 0.015098893336472796,
+    "macro_f1": 0.028497804674651878
+  },
+  "local_test_target_reached": false
+}

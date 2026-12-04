@@ -1,0 +1,58 @@
+{
+  "models": [
+    "final/full_roberta_large_bce/epoch_5",
+    "final/full_base_bce_title/epoch_4"
+  ],
+  "paths_relative_to_metadata": true,
+  "weights": [
+    0.5,
+    0.5
+  ],
+  "temperature": 1.0,
+  "threshold": [
+    0.09593063556230984,
+    0.17146496357662333,
+    0.1252997517585754,
+    0.1252997517585754,
+    0.1252997517585754,
+    0.16251821710025746,
+    0.1310930001486469,
+    0.18685336751597265,
+    0.09593063556230984,
+    0.1651374014495557,
+    0.1252997517585754,
+    0.1252997517585754,
+    0.13858776205188622,
+    0.1252997517585754
+  ],
+  "labels": [
+    "Economic",
+    "Capacity_and_resources",
+    "Morality",
+    "Fairness_and_equality",
+    "Legality_Constitutionality_and_jurisprudence",
+    "Policy_prescription_and_evaluation",
+    "Crime_and_punishment",
+    "Security_and_defense",
+    "Health_and_safety",
+    "Quality_of_life",
+    "Cultural_identity",
+    "Public_opinion",
+    "Political",
+    "External_regulation_and_reputation"
+  ],
+  "max_length": 512,
+  "model_max_lengths": [
+    512,
+    512
+  ],
+  "model_types": [
+    "transformer",
+    "transformer"
+  ],
+  "model_scopes": [
+    "all_released_training",
+    "all_released_training"
+  ],
+  "batch_size": 1
+}

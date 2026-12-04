@@ -1,0 +1,41 @@
+{
+  "version": 3,
+  "config": {
+    "model": "FacebookAI/roberta-large",
+    "seed": 42,
+    "lr": 1e-05,
+    "epochs": 6,
+    "loss": "bce",
+    "max_length": 512,
+    "weight_decay": 0.01,
+    "warmup": 0.1,
+    "dropout": 0.1,
+    "name": "full_roberta_large_bce",
+    "freeze_embeddings": false,
+    "head_lr_multiplier": 1.0,
+    "input_style": "paragraph_v5",
+    "use_title": false,
+    "robust_validation": true,
+    "gradient_checkpointing": true,
+    "patience": 2,
+    "large": true
+  },
+  "data_fingerprint": "592532852e4bf8352bde62070a1a4dc7ab55e4ab8bf9fba79fbc560349661814",
+  "labels": [
+    "Economic",
+    "Capacity_and_resources",
+    "Morality",
+    "Fairness_and_equality",
+    "Legality_Constitutionality_and_jurisprudence",
+    "Policy_prescription_and_evaluation",
+    "Crime_and_punishment",
+    "Security_and_defense",
+    "Health_and_safety",
+    "Quality_of_life",
+    "Cultural_identity",
+    "Public_opinion",
+    "Political",
+    "External_regulation_and_reputation"
+  ],
+  "refit_epochs": 5
+}

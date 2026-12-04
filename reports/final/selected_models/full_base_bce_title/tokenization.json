@@ -1,0 +1,13 @@
+{
+  "max_length": 512,
+  "paragraph_token_percentiles": [
+    60.0,
+    116.0,
+    135.0,
+    194.29999999999882,
+    313.0
+  ],
+  "rows_at_token_limit": 0,
+  "truly_truncated_rows": 0,
+  "policy": "Paragraph plus short title; long paragraphs keep head/tail"
+}

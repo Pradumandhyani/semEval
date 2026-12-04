@@ -1,0 +1,43 @@
+{
+  "config": {
+    "model": "microsoft/deberta-v3-base",
+    "seed": 42,
+    "lr": 2e-05,
+    "epochs": 8,
+    "loss": "bce",
+    "max_length": 512,
+    "weight_decay": 0.01,
+    "warmup": 0.1,
+    "dropout": 0.1,
+    "name": "full_base_bce_title",
+    "freeze_embeddings": false,
+    "head_lr_multiplier": 1.0,
+    "input_style": "paragraph_v5",
+    "use_title": true,
+    "robust_validation": true,
+    "gradient_checkpointing": false,
+    "patience": 2
+  },
+  "epochs_ran": 4,
+  "seconds": 50.752408750355244,
+  "batch_size": 16,
+  "pos_weight": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "precision": "torch.bfloat16",
+  "frozen_embeddings": false,
+  "peak_gpu_memory_gb": 8.190297603607178
+}

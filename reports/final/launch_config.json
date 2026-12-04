@@ -1,0 +1,12 @@
+{
+  "profile": "h100",
+  "max_length": 512,
+  "max_hours": 6.0,
+  "project": "/home/lakshay.sharma/semeval_gpu_v3",
+  "launcher_version": 5,
+  "prepare_only": false,
+  "offline": true,
+  "review_selection": false,
+  "reselect_only": false,
+  "hf_cache": "/home/lakshay.sharma/semeval_gpu_v3/hf_cache"
+}

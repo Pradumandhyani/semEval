@@ -1,0 +1,110 @@
+{
+  "rows": 558,
+  "zip": "/home/lakshay.sharma/semeval_gpu_v3/outputs/h100_v5/submission_en_dev.zip",
+  "sha256": "67011502f1fdd08667f9cf8de184875fb110fe6ce700f34618f514b962d56646",
+  "selected": {
+    "members": [
+      "full_roberta_large_bce",
+      "full_base_bce_title"
+    ],
+    "weights": [
+      0.5,
+      0.5
+    ],
+    "method": "regularized_per_label",
+    "temperature": 1.0,
+    "threshold": [
+      0.09593063556230984,
+      0.17146496357662333,
+      0.1252997517585754,
+      0.1252997517585754,
+      0.1252997517585754,
+      0.16251821710025746,
+      0.1310930001486469,
+      0.18685336751597265,
+      0.09593063556230984,
+      0.1651374014495557,
+      0.1252997517585754,
+      0.1252997517585754,
+      0.13858776205188622,
+      0.1252997517585754
+    ],
+    "micro_precision": 0.361323155216285,
+    "micro_recall": 0.4913494809688581,
+    "micro_f1": 0.41642228739002934,
+    "macro_precision": 0.4781595915950938,
+    "macro_recall": 0.33247389320918735,
+    "macro_f1": 0.27830218128019596,
+    "hamming_loss": 0.11667744020685197,
+    "exact_match_accuracy": 0.18552036199095023,
+    "calibration_strategy": "per_label",
+    "calibration_folds": 4,
+    "selection_basis": "article_grouped_calibration_cv",
+    "full_validation_scores": {
+      "micro_precision": 0.3968253968253968,
+      "micro_recall": 0.5190311418685121,
+      "micro_f1": 0.4497751124437781,
+      "macro_precision": 0.50913123827854,
+      "macro_recall": 0.34961409505527147,
+      "macro_f1": 0.2992085453135569,
+      "hamming_loss": 0.10827407886231416,
+      "exact_match_accuracy": 0.21266968325791855
+    },
+    "threshold_trials": [
+      {
+        "strategy": "global",
+        "micro_precision": 0.3,
+        "micro_recall": 0.47750865051903113,
+        "micro_f1": 0.3684913217623498,
+        "macro_precision": 0.45231946502571646,
+        "macro_recall": 0.33964231846584786,
+        "macro_f1": 0.2577357806591207,
+        "hamming_loss": 0.13994828700711054,
+        "exact_match_accuracy": 0.13122171945701358
+      },
+      {
+        "strategy": "global_temperature",
+        "micro_precision": 0.3,
+        "micro_recall": 0.47750865051903113,
+        "micro_f1": 0.3684913217623498,
+        "macro_precision": 0.45231946502571646,
+        "macro_recall": 0.33964231846584786,
+        "macro_f1": 0.2577357806591207,
+        "hamming_loss": 0.13994828700711054,
+        "exact_match_accuracy": 0.13122171945701358
+      },
+      {
+        "strategy": "per_label",
+        "micro_precision": 0.361323155216285,
+        "micro_recall": 0.4913494809688581,
+        "micro_f1": 0.41642228739002934,
+        "macro_precision": 0.4781595915950938,
+        "macro_recall": 0.33247389320918735,
+        "macro_f1": 0.27830218128019596,
+        "hamming_loss": 0.11667744020685197,
+        "exact_match_accuracy": 0.18552036199095023
+      },
+      {
+        "strategy": "per_label_temperature",
+        "micro_precision": 0.361323155216285,
+        "micro_recall": 0.4913494809688581,
+        "micro_f1": 0.41642228739002934,
+        "macro_precision": 0.4781595915950938,
+        "macro_recall": 0.33247389320918735,
+        "macro_f1": 0.27830218128019596,
+        "hamming_loss": 0.11667744020685197,
+        "exact_match_accuracy": 0.18552036199095023
+      }
+    ]
+  },
+  "models": [
+    "final/full_roberta_large_bce/epoch_5",
+    "final/full_base_bce_title/epoch_4"
+  ],
+  "model_scopes": [
+    "all_released_training",
+    "all_released_training"
+  ],
+  "budget_paused": false,
+  "refit_requested": true
+}

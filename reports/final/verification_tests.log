@@ -1,0 +1,50 @@
+test_relative_attention_checkpointing_and_accumulated_backward (test_backprop.BackwardRegressionTests.test_relative_attention_checkpointing_and_accumulated_backward) ... 
+DEBERTA_BACKWARD_SMOKE_TEST {"device": "cpu", "torch": "2.6.0+cpu", "transformers": "4.57.1", "micro_batches": 2, "compared_parameters": 55, "losses": [[0.8413216471672058, 0.7917585372924805], [0.8413216471672058, 0.7917585372924805]], "checkpoint_mode": "non_reentrant", "status": "passed"}
+ok
+test_heldout_probabilities_are_cached_not_full_data_model_predictions (test_baseline_selection.BaselineCandidateTests.test_heldout_probabilities_are_cached_not_full_data_model_predictions) ... ok
+test_import_validates_fingerprint_labels_and_validation_shape (test_baseline_selection.BaselineCandidateTests.test_import_validates_fingerprint_labels_and_validation_shape) ... ok
+test_compatible_full_refit_is_available_for_development_only (test_baseline_selection.SelectionPipelineTests.test_compatible_full_refit_is_available_for_development_only) ... ok
+test_stronger_baseline_is_selected_without_gpu_or_training_and_old_report_survives (test_baseline_selection.SelectionPipelineTests.test_stronger_baseline_is_selected_without_gpu_or_training_and_old_report_survives) ... ok
+test_rejects_misaligned_or_invalid_probabilities (test_gpu_experiments.OptimizationTests.test_rejects_misaligned_or_invalid_probabilities) ... ok
+test_selection_rejects_harmful_ensemble_members (test_gpu_experiments.OptimizationTests.test_selection_rejects_harmful_ensemble_members) ... ok
+test_all_losses_have_finite_gradients (test_gpu_experiments.TrainingTests.test_all_losses_have_finite_gradients) ... ok
+test_complete_pipeline_packages_and_reuses_a_finished_run (test_gpu_experiments.TrainingTests.test_complete_pipeline_packages_and_reuses_a_finished_run) ... {"torch": "2.6.0+cpu", "gpu": "Mock GPU", "memory_gb": 16.0, "precision": "torch.float32", "profile": "balanced", "data_fingerprint": "3d5b03eef7523b4794f2fc2c6ca940978ab641dc0469eb9ad14571c1219d5443"}
+LOCAL TEST RESULTS {"micro_precision": 0.07142857142857142, "micro_recall": 1.0, "micro_f1": 0.13333333333333333, "macro_precision": 0.13333333333333333, "macro_recall": 1.0, "macro_f1": 0.17777777777777776, "hamming_loss": 0.9285714285714286, "exact_match_accuracy": 0.0}
+SUBMISSION_READY {"rows": 1, "zip": "outputs\\gpu_v3\\submission_en_dev.zip", "sha256": "0bb446b5835b27e03783db68e30f04bffe0443228a856f20c18d4971fe41737b"}
+{"torch": "2.6.0+cpu", "gpu": "Mock GPU", "memory_gb": 16.0, "precision": "torch.float32", "profile": "balanced", "data_fingerprint": "3d5b03eef7523b4794f2fc2c6ca940978ab641dc0469eb9ad14571c1219d5443"}
+LOCAL TEST RESULTS {"micro_precision": 0.07142857142857142, "micro_recall": 1.0, "micro_f1": 0.13333333333333333, "macro_precision": 0.13333333333333333, "macro_recall": 1.0, "macro_f1": 0.17777777777777776, "hamming_loss": 0.9285714285714286, "exact_match_accuracy": 0.0}
+SUBMISSION_READY {"rows": 1, "zip": "outputs\\gpu_v3\\submission_en_dev.zip", "sha256": "0bb446b5835b27e03783db68e30f04bffe0443228a856f20c18d4971fe41737b"}
+ok
+test_hardware_precision_and_memory_batch_selection (test_gpu_experiments.TrainingTests.test_hardware_precision_and_memory_batch_selection) ... ok
+test_interrupted_fit_matches_uninterrupted_weights (test_gpu_experiments.TrainingTests.test_interrupted_fit_matches_uninterrupted_weights) ... {"run": "base_bce", "epoch": 1, "training_loss": 0.6510206639766694, "elapsed_seconds": 0.015000000013969839, "peak_gpu_memory_gb": 0.0, "validation_loss": 0.6565057833989462, "threshold": 0.5499999999999999, "micro_f1": 0.16666666666666666, "micro_precision": 0.16666666666666666, "micro_recall": 0.16666666666666666, "macro_precision": 0.9444444444444445, "macro_recall": 0.6666666666666666, "macro_f1": 0.619047619047619, "hamming_loss": 0.11904761904761904, "exact_match_accuracy": 0.16666666666666666}
+{"run": "base_bce", "epoch": 2, "training_loss": 0.6481967329978943, "elapsed_seconds": 0.045999999972991645, "peak_gpu_memory_gb": 0.0, "validation_loss": 0.6564749081929525, "threshold": 0.5499999999999999, "micro_f1": 0.16666666666666666, "micro_precision": 0.16666666666666666, "micro_recall": 0.16666666666666666, "macro_precision": 0.9444444444444445, "macro_recall": 0.6666666666666666, "macro_f1": 0.619047619047619, "hamming_loss": 0.11904761904761904, "exact_match_accuracy": 0.16666666666666666}
+RESUMING base_bce: epoch 1, micro-batch 8
+{"run": "base_bce", "epoch": 1, "training_loss": 0.6510206639766694, "elapsed_seconds": 0.030999999959021807, "peak_gpu_memory_gb": 0.0, "validation_loss": 0.6565057833989462, "threshold": 0.5499999999999999, "micro_f1": 0.16666666666666666, "micro_precision": 0.16666666666666666, "micro_recall": 0.16666666666666666, "macro_precision": 0.9444444444444445, "macro_recall": 0.6666666666666666, "macro_f1": 0.619047619047619, "hamming_loss": 0.11904761904761904, "exact_match_accuracy": 0.16666666666666666}
+{"run": "base_bce", "epoch": 2, "training_loss": 0.6481967329978943, "elapsed_seconds": 0.0779999999795109, "peak_gpu_memory_gb": 0.0, "validation_loss": 0.6564749081929525, "threshold": 0.5499999999999999, "micro_f1": 0.16666666666666666, "micro_precision": 0.16666666666666666, "micro_recall": 0.16666666666666666, "macro_precision": 0.9444444444444445, "macro_recall": 0.6666666666666666, "macro_f1": 0.619047619047619, "hamming_loss": 0.11904761904761904, "exact_match_accuracy": 0.16666666666666666}
+ok
+test_random_state_round_trips_with_restricted_loader (test_gpu_experiments.TrainingTests.test_random_state_round_trips_with_restricted_loader) ... ok
+test_saved_prediction_import_and_comparison (test_gpu_experiments.TrainingTests.test_saved_prediction_import_and_comparison) ... ok
+test_downloads_only_one_weight_format (test_offline_launch.CachedModelTests.test_downloads_only_one_weight_format) ... ok
+test_offline_preparation_never_queries_remote_api (test_offline_launch.CachedModelTests.test_offline_preparation_never_queries_remote_api) ... Checking cached model: microsoft/deberta-v3-base
+ok
+test_rejects_incomplete_sharded_weights (test_offline_launch.CachedModelTests.test_rejects_incomplete_sharded_weights) ... ok
+test_offline_disables_installs_and_checks_cache (test_offline_launch.LauncherModeTests.test_offline_disables_installs_and_checks_cache) ... ok
+test_prepare_only_does_not_probe_or_train_on_gpu (test_offline_launch.LauncherModeTests.test_prepare_only_does_not_probe_or_train_on_gpu) ... ok
+test_reselection_skips_training_and_preserves_output_paths (test_offline_launch.LauncherModeTests.test_reselection_skips_training_and_preserves_output_paths) ... ok
+test_validation_review_uses_existing_predictions_without_gpu_or_installs (test_offline_launch.LauncherModeTests.test_validation_review_uses_existing_predictions_without_gpu_or_installs) ... ok
+test_crlf_offsets_preserved (test_pipeline.PipelineTests.test_crlf_offsets_preserved) ... ok
+test_metric_matches_official_scorer (test_pipeline.PipelineTests.test_metric_matches_official_scorer) ... ok
+test_no_train_dev_or_split_article_overlap (test_pipeline.PipelineTests.test_no_train_dev_or_split_article_overlap) ... ok
+test_zip_empty_labels_and_missing_keys (test_pipeline.PipelineTests.test_zip_empty_labels_and_missing_keys) ... ok
+test_audit_retains_valid_no_frame_rows_and_original_fixed_split (test_research_checks.CalibrationTests.test_audit_retains_valid_no_frame_rows_and_original_fixed_split) ... ok
+test_exact_threshold_matches_brute_force_with_ties_and_none (test_research_checks.CalibrationTests.test_exact_threshold_matches_brute_force_with_ties_and_none) ... ok
+test_grouped_calibration_keeps_articles_together_and_prefers_simple_policy (test_research_checks.CalibrationTests.test_grouped_calibration_keeps_articles_together_and_prefers_simple_policy) ... ok
+test_full_finetuning_saves_input_style_and_updates_embedding_weights (test_research_checks.TrainingControlTests.test_full_finetuning_saves_input_style_and_updates_embedding_weights) ... ok
+test_h100_profile_uses_plain_bce_and_fully_trainable_models (test_research_checks.TrainingControlTests.test_h100_profile_uses_plain_bce_and_fully_trainable_models) ... ok
+test_paragraph_only_inputs_use_single_sequence_and_keep_no_frame_targets (test_research_checks.TrainingControlTests.test_paragraph_only_inputs_use_single_sequence_and_keep_no_frame_targets) ... ok
+test_unfrozen_deberta_embeddings_receive_finite_gradients (test_research_checks.TrainingControlTests.test_unfrozen_deberta_embeddings_receive_finite_gradients) ... ok
+
+----------------------------------------------------------------------
+Ran 31 tests in 11.006s
+
+OK
